@@ -1,0 +1,18 @@
+{
+ "formato": 1,
+ "modpacks": [
+  {
+   "codigo": "PTheNOfficial/michinners",
+   "nombre": "michinners",
+   "titulo": "Michin",
+   "descripcion": null,
+   "minecraft": "1.21.1",
+   "cargador": "neoforge",
+   "revision": 1,
+   "actualizado": "2026-12-03T18:13:56.239Z",
+   "archivos": 394,
+   "nota": null
+  }
+ ],
+ "mods": []
+}
