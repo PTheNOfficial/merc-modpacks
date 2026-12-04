@@ -7,8 +7,8 @@
   "type": "neoforge",
   "version": "21.1.259"
  },
- "revision": 1,
- "actualizado": "2026-12-03T18:13:56.239Z",
+ "revision": 2,
+ "actualizado": "2026-12-04T16:45:59.626Z",
  "nota": null,
  "estricto": true,
  "servidor": null,
@@ -180,16 +180,16 @@
    "version": "19.0.0.1"
   },
   {
-   "ruta": "mods/ContinuityNeoForge-3.0.12+1.21.1.jar",
-   "url": "https://cdn.modrinth.com/data/AOAMhINn/versions/E2mMwvYG/ContinuityNeoForge-3.0.12%2B1.21.1.jar",
-   "sha1": "ff259fb9872de53f5965ea37cb0323bb7dc2dffe",
-   "tamano": 1026259,
+   "ruta": "mods/ContinuityNeoForge-3.0.13+1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/AOAMhINn/versions/P8RhPA0Y/ContinuityNeoForge-3.0.13%2B1.21.1.jar",
+   "sha1": "bfd80e81efe1b0acb81a386ccbf1725e4dd78353",
+   "tamano": 1026559,
    "titulo": "Continuity: NeoForged",
    "icono": "https://cdn.modrinth.com/data/AOAMhINn/276eda99f8697154365ff12ad7cd0df1336136bc_96.webp",
    "fuente": "modrinth",
    "proyectoId": "AOAMhINn",
-   "versionId": "E2mMwvYG",
-   "version": "3.0.12+1.21.1"
+   "versionId": "P8RhPA0Y",
+   "version": "3.0.13+1.21.1"
   },
   {
    "ruta": "mods/Controlling-neoforge-1.21.1-19.0.7.jar",
@@ -594,16 +594,16 @@
    "version": "3.1.1"
   },
   {
-   "ruta": "mods/MoogsStructureLib-neoforge-1.21.1-3.4.2.jar",
-   "url": "https://cdn.modrinth.com/data/1oUDhxuy/versions/wcg4mE4e/MoogsStructureLib-neoforge-1.21.1-3.4.2.jar",
-   "sha1": "c379b8d5dc1a4b1e8987da1052d6b4de81354d72",
-   "tamano": 1094979,
+   "ruta": "mods/MoogsStructureLib-neoforge-1.21.1-4.1.0.jar",
+   "url": "https://cdn.modrinth.com/data/1oUDhxuy/versions/yjcoNVeN/MoogsStructureLib-neoforge-1.21.1-4.1.0.jar",
+   "sha1": "ad8a4e94521899c1b03bb7bb04fd9a499e068094",
+   "tamano": 1185326,
    "titulo": "Moog's Structure Lib (moogs_structures)",
    "icono": "https://cdn.modrinth.com/data/1oUDhxuy/edb1c17063f481da9bfdb5f584ee0e92073bb782.gif",
    "fuente": "modrinth",
    "proyectoId": "1oUDhxuy",
-   "versionId": "wcg4mE4e",
-   "version": "3.4.2-neoforge-1.21.1"
+   "versionId": "yjcoNVeN",
+   "version": "4.1.0-neoforge-1.21.1"
   },
   {
    "ruta": "mods/MouseTweaks-neoforge-mc1.21-2.26.1.jar",
@@ -1266,16 +1266,16 @@
    "version": "backpacked-neoforge-1.21.1-3.0.5.jar"
   },
   {
-   "ruta": "mods/balm-neoforge-1.21.1-21.0.67.jar",
-   "url": "https://cdn.modrinth.com/data/MBAkmtvl/versions/gMedgtzL/balm-neoforge-1.21.1-21.0.67.jar",
-   "sha1": "68c95ca8a6a87d26199d43ff6978bc94949329e3",
-   "tamano": 786010,
+   "ruta": "mods/balm-neoforge-1.21.1-21.0.68.jar",
+   "url": "https://cdn.modrinth.com/data/MBAkmtvl/versions/b9HO7oBA/balm-neoforge-1.21.1-21.0.68.jar",
+   "sha1": "be8a1146d9d551edb115096c3045711360775fb0",
+   "tamano": 786009,
    "titulo": "Balm",
    "icono": "https://cdn.modrinth.com/data/MBAkmtvl/285b7bcfd6e525c043e640b08f3efc0cde90f7dd_96.webp",
    "fuente": "modrinth",
    "proyectoId": "MBAkmtvl",
-   "versionId": "gMedgtzL",
-   "version": "21.0.67+neoforge-1.21.1"
+   "versionId": "b9HO7oBA",
+   "version": "21.0.68+neoforge-1.21.1"
   },
   {
    "ruta": "mods/barehanded-neoforge-1.21.1-1.6.6.jar",
@@ -1494,16 +1494,16 @@
    "version": "0.15.7"
   },
   {
-   "ruta": "mods/chloride-NEOFORGE-mc1.21.1-v1.8.1.jar",
-   "url": "https://cdn.modrinth.com/data/yD9qW65f/versions/IgWRdE2d/chloride-NEOFORGE-mc1.21.1-v1.8.1.jar",
-   "sha1": "50454011525e2862678b15d94484fd32a5a54dfb",
-   "tamano": 527889,
+   "ruta": "mods/chloride-NEOFORGE-mc1.21.1-v2.0.0.jar",
+   "url": "https://cdn.modrinth.com/data/yD9qW65f/versions/r09BNHRI/chloride-NEOFORGE-mc1.21.1-v2.0.0.jar",
+   "sha1": "543d9f3a47e5a0cddb55d9bb0c6f5dab2e7ec733",
+   "tamano": 820472,
    "titulo": "(Sodium) Chloride",
    "icono": "https://cdn.modrinth.com/data/yD9qW65f/250a2ffc6d59e30d49aaaf65d62b94db5de80978_96.webp",
    "fuente": "modrinth",
    "proyectoId": "yD9qW65f",
-   "versionId": "IgWRdE2d",
-   "version": "1.8.1-NEO-1.21.1"
+   "versionId": "r09BNHRI",
+   "version": "NEOFORGE-mc1.21.1-v2.0.0"
   },
   {
    "ruta": "mods/chunkloaders-1.2.9-neoforge-mc1.21.jar",
@@ -2262,18 +2262,6 @@
    "version": "7.0.3-neoforge"
   },
   {
-   "ruta": "mods/fieldguide-1.27.1+1.21.1-neoforge.jar",
-   "url": "https://cdn.modrinth.com/data/72RRCWM6/versions/yMZpBPk7/fieldguide-1.27.1%2B1.21.1-neoforge.jar",
-   "sha1": "5695c7d50788bb522c25b9192ec025693135f557",
-   "tamano": 1342561,
-   "titulo": "Field Guide",
-   "icono": "https://cdn.modrinth.com/data/72RRCWM6/aff8f944a75aecb78ae9324be9d6880049cf026e.png",
-   "fuente": "modrinth",
-   "proyectoId": "72RRCWM6",
-   "versionId": "yMZpBPk7",
-   "version": "1.27.1+1.21.1-neoforge"
-  },
-  {
    "ruta": "mods/fish_n_ships-neoforge-1.21.1-1.1.2.jar",
    "url": "https://cdn.modrinth.com/data/dBB5hLnG/versions/qZLctUnG/fish_n_ships-neoforge-1.21.1-1.1.2.jar",
    "sha1": "3dd71ce86fd3f68029cceab0b9152088f20af05c",
@@ -2538,6 +2526,18 @@
    "version": "1.0.3"
   },
   {
+   "ruta": "mods/icys-better-horses-2.1.8-neo-1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/XlUm5I57/versions/hIDmOrOO/icys-better-horses-2.1.8-neo-1.21.1.jar",
+   "sha1": "5f99273b490a8e7f1626780819d72fcff5fef60e",
+   "tamano": 4090700,
+   "titulo": "Icy's Better Horses",
+   "icono": "https://cdn.modrinth.com/data/XlUm5I57/2183d1d20b79b41253e1cb5dcd5c1e6eabc3e120.gif",
+   "fuente": "modrinth",
+   "proyectoId": "XlUm5I57",
+   "versionId": "hIDmOrOO",
+   "version": "2.1.8"
+  },
+  {
    "ruta": "mods/immersive_optimization-neoforge-1.21.1-0.3.0.jar",
    "url": "https://cdn.modrinth.com/data/vNZgQmjg/versions/8pYXaw9M/immersive_optimization-neoforge-1.21.1-0.3.0.jar",
    "sha1": "57d6e83625189af7b84f429dc22f71183f803e0c",
@@ -2664,6 +2664,7 @@
    "tamano": 907133,
    "titulo": "Iris & Oculus Flywheel Compat",
    "icono": "https://cdn.modrinth.com/data/ndHYMY2K/7d3794f7fdc4974ce4386bfc3e0ec27140a33de5.png",
+   "opcional": true,
    "fuente": "modrinth",
    "proyectoId": "ndHYMY2K",
    "versionId": "6ZQz5Ow2",
@@ -2676,6 +2677,7 @@
    "tamano": 2540723,
    "titulo": "Iris Shaders",
    "icono": "https://cdn.modrinth.com/data/YL57xq9U/18d0e7f076d3d6ed5bedd472b853909aac5da202_96.webp",
+   "opcional": true,
    "fuente": "modrinth",
    "proyectoId": "YL57xq9U",
    "versionId": "KduFYu4t",
@@ -3084,6 +3086,18 @@
    "version": "5.28.0+mc1.21.1"
   },
   {
+   "ruta": "mods/modonomicon-1.21.1-neoforge-1.123.2.jar",
+   "url": "https://cdn.modrinth.com/data/692GClaE/versions/RKRESrQl/modonomicon-1.21.1-neoforge-1.123.2.jar",
+   "sha1": "84d3fdb72ff4abfeb8e06102cc56e1e289f55d1b",
+   "tamano": 2433732,
+   "titulo": "Modonomicon",
+   "icono": "https://cdn.modrinth.com/data/692GClaE/2ff28ac59b51945e62f2680166dc8322f112be2c.png",
+   "fuente": "modrinth",
+   "proyectoId": "692GClaE",
+   "versionId": "RKRESrQl",
+   "version": "1.21.1-1.123.2"
+  },
+  {
    "ruta": "mods/moonlight-1.21.1-3.9.2-neoforge.jar",
    "url": "https://cdn.modrinth.com/data/twkfQtEc/versions/GqMmkb57/moonlight-1.21.1-3.9.2-neoforge.jar",
    "sha1": "b5d9f7f7ec820ba7757ff4982222a5805b8ae8ef",
@@ -3228,16 +3242,16 @@
    "version": "3.3.1"
   },
   {
-   "ruta": "mods/particular-1.21.1-NeoForge-1.6.1.jar",
-   "url": "https://cdn.modrinth.com/data/pYFUU6cq/versions/me3CPlcs/particular-1.21.1-NeoForge-1.6.1.jar",
-   "sha1": "9f87c480939ebaca453ff22414e37afdd37579a1",
-   "tamano": 398461,
+   "ruta": "mods/particular-1.21.1-NeoForge-1.6.2.jar",
+   "url": "https://cdn.modrinth.com/data/pYFUU6cq/versions/cmqHOCrO/particular-1.21.1-NeoForge-1.6.2.jar",
+   "sha1": "41bab18ecf2ba4d78bba41959320ca1d36fb8654",
+   "tamano": 407500,
    "titulo": "Particular ✨ Reforged",
    "icono": "https://cdn.modrinth.com/data/pYFUU6cq/152536579fe8e475149273b64cabdef764b3da9f_96.webp",
    "fuente": "modrinth",
    "proyectoId": "pYFUU6cq",
-   "versionId": "me3CPlcs",
-   "version": "1.6.1"
+   "versionId": "cmqHOCrO",
+   "version": "1.6.2"
   },
   {
    "ruta": "mods/personality-1.21.1-5.0.2.jar",
@@ -4127,16 +4141,16 @@
    "version": "1.21.0-1.2.7"
   },
   {
-   "ruta": "mods/waystones-neoforge-1.21.1-21.1.47.jar",
-   "url": "https://cdn.modrinth.com/data/LOpKHB2A/versions/sE6fMBGR/waystones-neoforge-1.21.1-21.1.47.jar",
-   "sha1": "51c3390c2555416979905f9d1b05ebc1a4de29c8",
-   "tamano": 1254420,
+   "ruta": "mods/waystones-neoforge-1.21.1-21.1.48.jar",
+   "url": "https://cdn.modrinth.com/data/LOpKHB2A/versions/EpHwPiaA/waystones-neoforge-1.21.1-21.1.48.jar",
+   "sha1": "0ae4ae9ae6622e9dfca22cf611f995b0d5468919",
+   "tamano": 1254655,
    "titulo": "Waystones",
    "icono": "https://cdn.modrinth.com/data/LOpKHB2A/d56c030a875582aff5bab477ddcfec317a1610f0_96.webp",
    "fuente": "modrinth",
    "proyectoId": "LOpKHB2A",
-   "versionId": "sE6fMBGR",
-   "version": "21.1.47+neoforge-1.21.1"
+   "versionId": "EpHwPiaA",
+   "version": "21.1.48+neoforge-1.21.1"
   },
   {
    "ruta": "mods/waystonessable-2.0.0-SNAPSHOT.jar",
@@ -4293,18 +4307,6 @@
    "proyectoId": "H0Q0y5Fn",
    "versionId": "rGNW4u8E",
    "version": "1.8"
-  },
-  {
-   "ruta": "resourcepacks/Fresh Buckets.zip",
-   "url": "https://cdn.modrinth.com/data/Sb5mtr2w/versions/wjnaVig2/Fresh%20Buckets.zip",
-   "sha1": "df48c35512dbc9698abda0d85a21e7f425657fd9",
-   "tamano": 579481,
-   "titulo": "Fresh Buckets",
-   "icono": "https://cdn.modrinth.com/data/Sb5mtr2w/f0a55a3be5fc766b249ffff78bccdfa2fd90e42b.gif",
-   "fuente": "modrinth",
-   "proyectoId": "Sb5mtr2w",
-   "versionId": "wjnaVig2",
-   "version": "1.3"
   },
   {
    "ruta": "resourcepacks/Fresh Flowers and Plants.zip",
@@ -4719,11 +4721,115 @@
    "proyectoId": "RS1AZwUA",
    "versionId": "XG4EIE0w",
    "version": "1.21_R2"
+  },
+  {
+   "ruta": "shaderpacks/BSL_v10.1.8.zip",
+   "url": "https://cdn.modrinth.com/data/Q1vvjJYV/versions/Y68yiql9/BSL_v10.1.8.zip",
+   "sha1": "e89818c8827d0131c102fb480c3c3446624db0df",
+   "tamano": 1134153,
+   "titulo": "BSL Shaders",
+   "icono": "https://cdn.modrinth.com/data/Q1vvjJYV/2a611a3cb434fb52fb81fa5dace13c5d8b67e55d_96.webp",
+   "opcional": true,
+   "fuente": "modrinth",
+   "proyectoId": "Q1vvjJYV",
+   "versionId": "Y68yiql9",
+   "version": "10.1.8"
+  },
+  {
+   "ruta": "shaderpacks/Bliss_v2.1.2_(Chocapic13_Shaders_edit).zip",
+   "url": "https://cdn.modrinth.com/data/ZvMtQlho/versions/kC2Y8q1P/Bliss_v2.1.2_%28Chocapic13_Shaders_edit%29.zip",
+   "sha1": "ded6c8a98305f8aff90ef781e7585b33b8452cfd",
+   "tamano": 1791406,
+   "titulo": "Bliss Shaders",
+   "icono": "https://cdn.modrinth.com/data/ZvMtQlho/90145c971ea24387775108fc86c89bed9bd2c8f1_96.webp",
+   "opcional": true,
+   "fuente": "modrinth",
+   "proyectoId": "ZvMtQlho",
+   "versionId": "kC2Y8q1P",
+   "version": "2.1.2"
+  },
+  {
+   "ruta": "shaderpacks/ComplementaryUnbound_r5.10.1.zip",
+   "url": "https://cdn.modrinth.com/data/R6NEzAwj/versions/6R8q1g3h/ComplementaryUnbound_r5.10.1.zip",
+   "sha1": "25b3b06a6101c1e401e1d4074beaa9b23fe77cc5",
+   "tamano": 567670,
+   "titulo": "Complementary Shaders - Unbound",
+   "icono": "https://cdn.modrinth.com/data/R6NEzAwj/c85ce4049aac76360d2cd24fd9a7003de01ef312_96.webp",
+   "opcional": true,
+   "fuente": "modrinth",
+   "proyectoId": "R6NEzAwj",
+   "versionId": "6R8q1g3h",
+   "version": "r5.10.1"
+  },
+  {
+   "ruta": "shaderpacks/I Like Vanilla v1.5.0b.zip",
+   "url": "https://cdn.modrinth.com/data/DoODk4HD/versions/lrndU3YJ/I%20Like%20Vanilla%20v1.5.0b.zip",
+   "sha1": "d681b1555f28b521f1967a8e8ed84f8c281a7aba",
+   "tamano": 334513,
+   "titulo": "I Like Vanilla",
+   "icono": "https://cdn.modrinth.com/data/DoODk4HD/5b4af5f29752b405d5e2244d3757551ef323cdbd_96.webp",
+   "opcional": true,
+   "fuente": "modrinth",
+   "proyectoId": "DoODk4HD",
+   "versionId": "lrndU3YJ",
+   "version": "v1.5.0b"
+  },
+  {
+   "ruta": "shaderpacks/MakeUp-UltraFast-9.6b.zip",
+   "url": "https://cdn.modrinth.com/data/izsIPI7a/versions/lmC9ppNR/MakeUp-UltraFast-9.6b.zip",
+   "sha1": "a9c8a6e6282baa102002a59a848430346ea81996",
+   "tamano": 406863,
+   "titulo": "MakeUp - Ultra Fast",
+   "icono": "https://cdn.modrinth.com/data/izsIPI7a/a08432baa86b8ffd58c08f4b3a001ef976ff764d_96.webp",
+   "opcional": true,
+   "fuente": "modrinth",
+   "proyectoId": "izsIPI7a",
+   "versionId": "lmC9ppNR",
+   "version": "9.6b"
+  },
+  {
+   "ruta": "shaderpacks/Solas Shader V3.9.zip",
+   "url": "https://cdn.modrinth.com/data/EpQFjzrQ/versions/IsqhVpb8/Solas%20Shader%20V3.9.zip",
+   "sha1": "7130b2ef691aa90f117231ba9ab01e7f6fca6fab",
+   "tamano": 1243081,
+   "titulo": "Solas Shader",
+   "icono": "https://cdn.modrinth.com/data/EpQFjzrQ/e3efc6ba7a63f9e1cf473a794d0224a6daf243c7_96.webp",
+   "opcional": true,
+   "fuente": "modrinth",
+   "proyectoId": "EpQFjzrQ",
+   "versionId": "IsqhVpb8",
+   "version": "3.9"
+  },
+  {
+   "ruta": "shaderpacks/VanillaPlus_v3.3.zip",
+   "url": "https://cdn.modrinth.com/data/EPsIYDj1/versions/U3rhmRqW/VanillaPlus_v3.3.zip",
+   "sha1": "e3e6d764cfb598fc4d0e62c6dd99f1211037ee38",
+   "tamano": 445002,
+   "titulo": "Vanilla Plus Shader",
+   "icono": "https://cdn.modrinth.com/data/EPsIYDj1/ebc9166345b79c602c18df0dc9f7c4c68d28e998_96.webp",
+   "opcional": true,
+   "fuente": "modrinth",
+   "proyectoId": "EPsIYDj1",
+   "versionId": "U3rhmRqW",
+   "version": "3.3"
+  },
+  {
+   "ruta": "shaderpacks/photon_v1.4.zip",
+   "url": "https://cdn.modrinth.com/data/lLqFfGNs/versions/BnGklH5y/photon_v1.4.zip",
+   "sha1": "96c7730f5891a42e39bbf1f0f5a98fa99628a7fe",
+   "tamano": 3857333,
+   "titulo": "Photon Shaders",
+   "icono": "https://cdn.modrinth.com/data/lLqFfGNs/39cb5f12e7dcc68d6cb666f225fcb2b801dd70fb_96.webp",
+   "opcional": true,
+   "fuente": "modrinth",
+   "proyectoId": "lLqFfGNs",
+   "versionId": "BnGklH5y",
+   "version": "v1.4"
   }
  ],
  "config": {
-  "url": "https://github.com/PTheNOfficial/merc-modpacks/releases/download/pack-michinners/06fd0c735e86927c44b5db640f1d1217b45261bd.tgz",
-  "sha1": "06fd0c735e86927c44b5db640f1d1217b45261bd",
-  "tamano": 659765
+  "url": "https://github.com/PTheNOfficial/merc-modpacks/releases/download/pack-michinners/d951e9067639273ee6c1f29b31a1823fe84bb4e6.tgz",
+  "sha1": "d951e9067639273ee6c1f29b31a1823fe84bb4e6",
+  "tamano": 662937
  }
 }
