@@ -7,8 +7,8 @@
   "type": "neoforge",
   "version": "21.1.259"
  },
- "revision": 2,
- "actualizado": "2026-12-04T16:45:59.626Z",
+ "revision": 3,
+ "actualizado": "2026-12-04T17:13:46.727Z",
  "nota": null,
  "estricto": true,
  "servidor": null,
@@ -3697,6 +3697,18 @@
    "version": "0.1.6"
   },
   {
+   "ruta": "mods/skinlayers3d-neoforge-1.11.4-mc1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/zV5r3pPn/versions/GJTnQGfe/skinlayers3d-neoforge-1.11.4-mc1.21.1.jar",
+   "sha1": "d4864fac231ff3d360e08a82f06553c3f76de8a6",
+   "tamano": 1905514,
+   "titulo": "3D Skin Layers",
+   "icono": "https://cdn.modrinth.com/data/zV5r3pPn/ff7010d4ec0275609866c8b0f603b25e25949c08_96.webp",
+   "fuente": "modrinth",
+   "proyectoId": "zV5r3pPn",
+   "versionId": "GJTnQGfe",
+   "version": "1.11.4"
+  },
+  {
    "ruta": "mods/sliceanddice-4.3.4-neoforge.jar",
    "url": "https://cdn.modrinth.com/data/GmjmRQ0A/versions/D6mQaFRW/sliceanddice-4.3.4-neoforge.jar",
    "sha1": "bfcb12d13465caf6743f200fbd755b72705011e4",
@@ -4828,8 +4840,8 @@
   }
  ],
  "config": {
-  "url": "https://github.com/PTheNOfficial/merc-modpacks/releases/download/pack-michinners/d951e9067639273ee6c1f29b31a1823fe84bb4e6.tgz",
-  "sha1": "d951e9067639273ee6c1f29b31a1823fe84bb4e6",
-  "tamano": 662937
+  "url": "https://github.com/PTheNOfficial/merc-modpacks/releases/download/pack-michinners/6e7821fa0417688f97e27dd490e44288a3e0ebb3.tgz",
+  "sha1": "6e7821fa0417688f97e27dd490e44288a3e0ebb3",
+  "tamano": 668958
  }
 }
