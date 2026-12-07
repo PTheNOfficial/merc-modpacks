@@ -7,9 +7,9 @@
   "type": "neoforge",
   "version": "21.1.259"
  },
- "revision": 4,
- "actualizado": "2026-12-07T02:43:35.399Z",
- "nota": "Quité Jenny's mdo",
+ "revision": 5,
+ "actualizado": "2026-12-07T18:30:00.140Z",
+ "nota": "Removed Waystones (es un mod demasiado op)",
  "estricto": true,
  "servidor": null,
  "archivos": [
@@ -887,17 +887,17 @@
    "version": "0.9.3"
   },
   {
-   "ruta": "mods/Resourcify (1.21.1-neoforge)-1.8.7.jar",
-   "url": "https://cdn.modrinth.com/data/RLzHAoZe/versions/5KyUPNjh/Resourcify%20%281.21.1-neoforge%29-1.8.7.jar",
-   "sha1": "b21851bb62eeb69e961b5cd8e7006d1ab85f0d2b",
-   "tamano": 2946897,
+   "ruta": "mods/Resourcify (1.21.1-neoforge)-1.8.8.jar",
+   "url": "https://cdn.modrinth.com/data/RLzHAoZe/versions/YbzFFfWg/Resourcify%20%281.21.1-neoforge%29-1.8.8.jar",
+   "sha1": "a86517c9eb64d2d55208581372f512e628d72e47",
+   "tamano": 2978311,
    "titulo": "Resourcify",
    "icono": "https://cdn.modrinth.com/data/RLzHAoZe/a353989ea9f0f124ebe7cf3e67274c2d72751431_96.webp",
    "opcional": true,
    "fuente": "modrinth",
    "proyectoId": "RLzHAoZe",
-   "versionId": "5KyUPNjh",
-   "version": "1.8.7"
+   "versionId": "YbzFFfWg",
+   "version": "1.8.8"
   },
   {
    "ruta": "mods/Ribbits-1.21.1-NeoForge-4.1.6.jar",
@@ -1861,18 +1861,6 @@
    "version": "2.0.0"
   },
   {
-   "ruta": "mods/create_waystones_recipes-3.0.1.b.jar",
-   "url": "https://cdn.modrinth.com/data/wQpKGqNJ/versions/KZ8x4j1W/create_waystones_recipes-3.0.1.b.jar",
-   "sha1": "9f5aaac9552f4a2b2a80caf17555396ca472a72c",
-   "tamano": 149344,
-   "titulo": "Create Waystones Recipes",
-   "icono": "https://cdn.modrinth.com/data/wQpKGqNJ/bd7daa6946af59e7dfb95aae6f3ace98b78570fd_96.webp",
-   "fuente": "modrinth",
-   "proyectoId": "wQpKGqNJ",
-   "versionId": "KZ8x4j1W",
-   "version": "3.0.1.b"
-  },
-  {
    "ruta": "mods/createbetterfps-1.21.1-1.1.5.jar",
    "url": "https://cdn.modrinth.com/data/lMYIHZNH/versions/dxmPYimo/createbetterfps-1.21.1-1.1.5.jar",
    "sha1": "c06111569e30af58d1cec4b4ee4b545f0021172a",
@@ -2402,16 +2390,16 @@
    "version": "neoforge-5.0.6+mc1.21.1"
   },
   {
-   "ruta": "mods/ftb-library-neoforge-2101.1.40.jar",
-   "url": "https://edge.forgecdn.net/files/9650/381/ftb-library-neoforge-2101.1.40.jar",
-   "sha1": "e5f24391a447754dbc6d37d866981f47d67bb664",
-   "tamano": 1643436,
+   "ruta": "mods/ftb-library-neoforge-2101.1.41.jar",
+   "url": "https://edge.forgecdn.net/files/10116/940/ftb-library-neoforge-2101.1.41.jar",
+   "sha1": "74f01c5288fa370996e18260597b46ec58bc4c55",
+   "tamano": 1709635,
    "titulo": "FTB Library (NeoForge)",
    "icono": "https://media.forgecdn.net/avatars/thumbnails/972/575/256/256/638474885844428954.png",
    "fuente": "curseforge",
    "proyectoId": "404465",
-   "versionId": "9650381",
-   "version": "ftb-library-neoforge-2101.1.40.jar"
+   "versionId": "10116940",
+   "version": "ftb-library-neoforge-2101.1.41.jar"
   },
   {
    "ruta": "mods/ftb-quests-neoforge-2101.1.39.jar",
@@ -3191,16 +3179,16 @@
    "version": "2.3.2-1.21.1"
   },
   {
-   "ruta": "mods/nerb-neoforge-0.6.2+1.21.1.jar",
-   "url": "https://cdn.modrinth.com/data/bQh7xzFq/versions/JxnUIrYz/nerb-neoforge-0.6.2%2B1.21.1.jar",
-   "sha1": "6996908a02219a3d189606eae369060f39d3deda",
-   "tamano": 49982,
+   "ruta": "mods/nerb-neoforge-0.6.2.1+1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/bQh7xzFq/versions/xYoXxIVs/nerb-neoforge-0.6.2.1%2B1.21.1.jar",
+   "sha1": "4cbe7bc85a2dc12820c6e88355dd3eed7dfeaea8",
+   "tamano": 50018,
    "titulo": "Not Enough Recipe Book [NERB]",
    "icono": "https://cdn.modrinth.com/data/bQh7xzFq/9071fc29ed5898a26c59fdb89c449e868edac7b3.gif",
    "fuente": "modrinth",
    "proyectoId": "bQh7xzFq",
-   "versionId": "JxnUIrYz",
-   "version": "0.6.2+1.21.1"
+   "versionId": "xYoXxIVs",
+   "version": "0.6.2.1+1.21.1"
   },
   {
    "ruta": "mods/noisium-neoforge-2.7.0+mc1.21-1.21.1.jar",
@@ -4164,30 +4152,6 @@
    "proyectoId": "AtB5mHky",
    "versionId": "uWr2aTW9",
    "version": "1.21.0-1.2.7"
-  },
-  {
-   "ruta": "mods/waystones-neoforge-1.21.1-21.1.48.jar",
-   "url": "https://cdn.modrinth.com/data/LOpKHB2A/versions/EpHwPiaA/waystones-neoforge-1.21.1-21.1.48.jar",
-   "sha1": "0ae4ae9ae6622e9dfca22cf611f995b0d5468919",
-   "tamano": 1254655,
-   "titulo": "Waystones",
-   "icono": "https://cdn.modrinth.com/data/LOpKHB2A/d56c030a875582aff5bab477ddcfec317a1610f0_96.webp",
-   "fuente": "modrinth",
-   "proyectoId": "LOpKHB2A",
-   "versionId": "EpHwPiaA",
-   "version": "21.1.48+neoforge-1.21.1"
-  },
-  {
-   "ruta": "mods/waystonessable-2.0.0-SNAPSHOT.jar",
-   "url": "https://cdn.modrinth.com/data/BxhPGfcK/versions/oFvFX8W4/waystonessable-2.0.0-SNAPSHOT.jar",
-   "sha1": "a1232c2ba255dffecfe7e24551928eaec503f472",
-   "tamano": 136386,
-   "titulo": "Waystones: Sable (Create Aeronautics Addon)",
-   "icono": "https://cdn.modrinth.com/data/BxhPGfcK/ea07787d00ec59188b9885a4d6fbd95e69e1458d_96.webp",
-   "fuente": "modrinth",
-   "proyectoId": "BxhPGfcK",
-   "versionId": "oFvFX8W4",
-   "version": "2.0.0-SNAPSHOT"
   },
   {
    "ruta": "mods/whitecap-2.4.2-neoforge-1.21.1.jar",
