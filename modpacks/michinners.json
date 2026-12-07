@@ -7,9 +7,9 @@
   "type": "neoforge",
   "version": "21.1.259"
  },
- "revision": 3,
- "actualizado": "2026-12-04T17:13:46.727Z",
- "nota": null,
+ "revision": 4,
+ "actualizado": "2026-12-07T02:43:35.399Z",
+ "nota": "Quité Jenny's mdo",
  "estricto": true,
  "servidor": null,
  "archivos": [
@@ -24,6 +24,18 @@
    "proyectoId": "2hl2n0xu",
    "versionId": "EK7eZaba",
    "version": "NeoForge-1.21.1-1.0.1"
+  },
+  {
+   "ruta": "mods/AeroPropBlur-1.21.1-1.0a.jar",
+   "url": "https://cdn.modrinth.com/data/uKFK3MBp/versions/27nROiTP/AeroPropBlur-1.21.1-1.0a.jar",
+   "sha1": "5081bcd2b2d32b239983d0bfaa83c2e3669b1a5a",
+   "tamano": 22812,
+   "titulo": "Aeronautics Propeller Blur",
+   "icono": "https://cdn.modrinth.com/data/uKFK3MBp/ca92e380a95605ace0d95793ac77c4ed47528d86.gif",
+   "fuente": "modrinth",
+   "proyectoId": "uKFK3MBp",
+   "versionId": "27nROiTP",
+   "version": "1.0a"
   },
   {
    "ruta": "mods/AmbientSounds_NEOFORGE_v6.3.11_mc1.21.1.jar",
@@ -138,6 +150,7 @@
    "tamano": 70429,
    "titulo": "Chat Impressive Animation",
    "icono": "https://cdn.modrinth.com/data/DnL1AGAI/94dc7f885aff308e6af79d12f8f3d9923a413d09_96.webp",
+   "opcional": true,
    "fuente": "modrinth",
    "proyectoId": "DnL1AGAI",
    "versionId": "bt7XHLNp",
@@ -180,12 +193,25 @@
    "version": "19.0.0.1"
   },
   {
+   "ruta": "mods/ColdSweat-2.4.5.jar",
+   "url": "https://cdn.modrinth.com/data/uXhSmPjd/versions/LTu4f6QB/ColdSweat-2.4.5.jar",
+   "sha1": "4e598de6bb2d792ac3855bee445081c9456b613b",
+   "tamano": 2749625,
+   "titulo": "Cold Sweat",
+   "icono": "https://cdn.modrinth.com/data/uXhSmPjd/bf55420556c30d44d2f5cf7b8915705b9214b4ef.png",
+   "fuente": "modrinth",
+   "proyectoId": "uXhSmPjd",
+   "versionId": "LTu4f6QB",
+   "version": "2.4.5"
+  },
+  {
    "ruta": "mods/ContinuityNeoForge-3.0.13+1.21.1.jar",
    "url": "https://cdn.modrinth.com/data/AOAMhINn/versions/P8RhPA0Y/ContinuityNeoForge-3.0.13%2B1.21.1.jar",
    "sha1": "bfd80e81efe1b0acb81a386ccbf1725e4dd78353",
    "tamano": 1026559,
    "titulo": "Continuity: NeoForged",
    "icono": "https://cdn.modrinth.com/data/AOAMhINn/276eda99f8697154365ff12ad7cd0df1336136bc_96.webp",
+   "opcional": true,
    "fuente": "modrinth",
    "proyectoId": "AOAMhINn",
    "versionId": "P8RhPA0Y",
@@ -270,6 +296,7 @@
    "tamano": 36277,
    "titulo": "Ding",
    "icono": "https://cdn.modrinth.com/data/UEtTD3gP/3a8da1348167c9aea03b6f1fb56fa2a84042d695.png",
+   "opcional": true,
    "fuente": "modrinth",
    "proyectoId": "UEtTD3gP",
    "versionId": "xDYKoTCG",
@@ -282,6 +309,7 @@
    "tamano": 54991,
    "titulo": "Drip Sounds",
    "icono": "https://cdn.modrinth.com/data/T8MMXTpr/d338decae13e71b934605932901921c4d72b8b6f_96.webp",
+   "opcional": true,
    "fuente": "modrinth",
    "proyectoId": "T8MMXTpr",
    "versionId": "wA7GjiYi",
@@ -534,6 +562,18 @@
    "version": "1.5.5"
   },
   {
+   "ruta": "mods/Lift-n-Load-1.21.1-1.0c.jar",
+   "url": "https://cdn.modrinth.com/data/aJR8vXL6/versions/G7N1k717/Lift-n-Load-1.21.1-1.0c.jar",
+   "sha1": "60ad240e61882701b611f762651bccd58a3dd232",
+   "tamano": 261308,
+   "titulo": "Create: Lift n' Load |  Simulated/Aeronautics Addon",
+   "icono": "https://cdn.modrinth.com/data/aJR8vXL6/41618a21a907764ea1b0d9b50afbbeb6af51d299_96.webp",
+   "fuente": "modrinth",
+   "proyectoId": "aJR8vXL6",
+   "versionId": "G7N1k717",
+   "version": "1.0c"
+  },
+  {
    "ruta": "mods/LivingWind-NeoForge-1.21.1-v1.4.2.jar",
    "url": "https://edge.forgecdn.net/files/9974/590/LivingWind-NeoForge-1.21.1-v1.4.2.jar",
    "sha1": "b146d92e4526d2433fbc135b077e65c156009e0b",
@@ -558,28 +598,28 @@
    "version": "1.2.8"
   },
   {
-   "ruta": "mods/MoogsEndStructures-universal-1.21-2.1.1.jar",
-   "url": "https://cdn.modrinth.com/data/r4PuRGfV/versions/S7bUhX4n/MoogsEndStructures-universal-1.21-2.1.1.jar",
-   "sha1": "ef5f57f0e5d06a2f8bec5c073e01ddb061ad477a",
-   "tamano": 2285901,
+   "ruta": "mods/MoogsEndStructures-universal-1.21-2.2.0.jar",
+   "url": "https://cdn.modrinth.com/data/r4PuRGfV/versions/oYzudvmq/MoogsEndStructures-universal-1.21-2.2.0.jar",
+   "sha1": "f1d19fcd63cdb57701811a7f58bc9b281c9295f5",
+   "tamano": 3362385,
    "titulo": "MES - Moog's End Structures",
    "icono": "https://cdn.modrinth.com/data/r4PuRGfV/d6eddee27d7863a8bae92c5d0a91a80b8e89f537.gif",
    "fuente": "modrinth",
    "proyectoId": "r4PuRGfV",
-   "versionId": "S7bUhX4n",
-   "version": "2.1.1"
+   "versionId": "oYzudvmq",
+   "version": "2.2.0"
   },
   {
-   "ruta": "mods/MoogsMineshaftsReimagined-universal-1.21-1.1.0.jar",
-   "url": "https://cdn.modrinth.com/data/z25hqseO/versions/JJc7pNHb/MoogsMineshaftsReimagined-universal-1.21-1.1.0.jar",
-   "sha1": "8062c40df67327fa880eafd7991a373035d254a8",
-   "tamano": 5067871,
+   "ruta": "mods/MoogsMineshaftsReimagined-universal-1.21-1.2.0.jar",
+   "url": "https://cdn.modrinth.com/data/z25hqseO/versions/POWRJtpd/MoogsMineshaftsReimagined-universal-1.21-1.2.0.jar",
+   "sha1": "51d21ab65d21e28b9e937a19033744ed76e8d9d8",
+   "tamano": 5235385,
    "titulo": "MMR - Moog's Mineshafts Reimagined",
    "icono": "https://cdn.modrinth.com/data/z25hqseO/f5661fab34c4c554f8becc7a8b4b57f680269c9d.gif",
    "fuente": "modrinth",
    "proyectoId": "z25hqseO",
-   "versionId": "JJc7pNHb",
-   "version": "1.1.0"
+   "versionId": "POWRJtpd",
+   "version": "1.2.0"
   },
   {
    "ruta": "mods/MoogsNetherStructures-universal-1.21-3.1.1.jar",
@@ -708,6 +748,7 @@
    "tamano": 320362,
    "titulo": "Particle Effects",
    "icono": "https://cdn.modrinth.com/data/PLAGcSFJ/a1c206381f51a0fb2bf5e5e38bb850392b31141b_96.webp",
+   "opcional": true,
    "fuente": "modrinth",
    "proyectoId": "PLAGcSFJ",
    "versionId": "Gl1GVtcP",
@@ -852,6 +893,7 @@
    "tamano": 2946897,
    "titulo": "Resourcify",
    "icono": "https://cdn.modrinth.com/data/RLzHAoZe/a353989ea9f0f124ebe7cf3e67274c2d72751431_96.webp",
+   "opcional": true,
    "fuente": "modrinth",
    "proyectoId": "RLzHAoZe",
    "versionId": "5KyUPNjh",
@@ -1134,6 +1176,30 @@
    "version": "1.21-2.3.2"
   },
   {
+   "ruta": "mods/aeronautics_windsound-1.0.1.jar",
+   "url": "https://cdn.modrinth.com/data/XU9MYvTx/versions/9p7pjRKb/aeronautics_windsound-1.0.1.jar",
+   "sha1": "85217302bce01231cbed608a2edfecc1f2cb2a81",
+   "tamano": 2090769,
+   "titulo": "Aeronautics Wind Sound",
+   "icono": "https://cdn.modrinth.com/data/XU9MYvTx/575e22a61b27a4ebffa1acecc1c72ad3c426ff13_96.webp",
+   "fuente": "modrinth",
+   "proyectoId": "XU9MYvTx",
+   "versionId": "9p7pjRKb",
+   "version": "1.0.1"
+  },
+  {
+   "ruta": "mods/aeronauticscompat-1.1.3.jar",
+   "url": "https://cdn.modrinth.com/data/aLVC5usA/versions/j10zlI9h/aeronauticscompat-1.1.3.jar",
+   "sha1": "4d1aea2d6e27705e284d4603aa3422d84464e406",
+   "tamano": 43764,
+   "titulo": "Create Aeronautics: Compatibility",
+   "icono": "https://cdn.modrinth.com/data/aLVC5usA/fa811e705c8dc932132f92817a3336b09922c000.png",
+   "fuente": "modrinth",
+   "proyectoId": "aLVC5usA",
+   "versionId": "j10zlI9h",
+   "version": "1.1.3"
+  },
+  {
    "ruta": "mods/alexscaves-2.0.10.jar",
    "url": "https://cdn.modrinth.com/data/kSsLSjEt/versions/pC1MYhqR/alexscaves-2.0.10.jar",
    "sha1": "366ddaac40f14cd0102f026b4d999753fc1db2a4",
@@ -1158,16 +1224,16 @@
    "version": "3.0.12+1.21.1-neoforge"
   },
   {
-   "ruta": "mods/amendments-1.21-2.3.4-neoforge.jar",
-   "url": "https://cdn.modrinth.com/data/6iTJugQR/versions/7Co35kkH/amendments-1.21-2.3.4-neoforge.jar",
-   "sha1": "480bc8b7bc3c4b2e05b244febaf396d66446beea",
-   "tamano": 1249888,
+   "ruta": "mods/amendments-1.21-2.3.5-neoforge.jar",
+   "url": "https://cdn.modrinth.com/data/6iTJugQR/versions/X7o83aAg/amendments-1.21-2.3.5-neoforge.jar",
+   "sha1": "977395998184616a90789bbdf2e5b5ab8c2e0b51",
+   "tamano": 1252682,
    "titulo": "Amendments",
    "icono": "https://cdn.modrinth.com/data/6iTJugQR/46e156f1c798bfc3c18bd2a55567af1086674f02_96.webp",
    "fuente": "modrinth",
    "proyectoId": "6iTJugQR",
-   "versionId": "7Co35kkH",
-   "version": "1.21-2.3.4"
+   "versionId": "X7o83aAg",
+   "version": "1.21-2.3.5"
   },
   {
    "ruta": "mods/another_furniture-neoforge-4.0.3.jar",
@@ -1192,6 +1258,18 @@
    "proyectoId": "lhGA9TYQ",
    "versionId": "xGfBrBzj",
    "version": "13.0.12+neoforge"
+  },
+  {
+   "ruta": "mods/asphodel_api-1.4.2+1.21.1-neoforge.jar",
+   "url": "https://cdn.modrinth.com/data/ZLBHdIxU/versions/Y0SQknC2/asphodel_api-1.4.2%2B1.21.1-neoforge.jar",
+   "sha1": "a5ca106c7097acd833832a3bf5b6d6a97dfb6a9a",
+   "tamano": 438407,
+   "titulo": "Asphodel API",
+   "icono": "https://cdn.modrinth.com/data/ZLBHdIxU/c39dfc87f37d798d6186afab710b8e7aaa54d554_96.webp",
+   "fuente": "modrinth",
+   "proyectoId": "ZLBHdIxU",
+   "versionId": "Y0SQknC2",
+   "version": "1.4.2+1.21.1-neoforge"
   },
   {
    "ruta": "mods/astemirlib_re-1.21.1-forge-1.2.988-SNAPSHOT.jar",
@@ -1264,6 +1342,18 @@
    "proyectoId": "352835",
    "versionId": "7866688",
    "version": "backpacked-neoforge-1.21.1-3.0.5.jar"
+  },
+  {
+   "ruta": "mods/ballastmod-0.1.1.jar",
+   "url": "https://cdn.modrinth.com/data/5ypXYrfG/versions/XzlV3NlT/ballastmod-0.1.1.jar",
+   "sha1": "dc7a83667104c1307e40de01468f0deb6702b400",
+   "tamano": 30381,
+   "titulo": "Create: Ballast",
+   "icono": "https://cdn.modrinth.com/data/5ypXYrfG/a159589df7a58390bae58a364a94568e54661819_96.webp",
+   "fuente": "modrinth",
+   "proyectoId": "5ypXYrfG",
+   "versionId": "XzlV3NlT",
+   "version": "0.1.1"
   },
   {
    "ruta": "mods/balm-neoforge-1.21.1-21.0.68.jar",
@@ -1398,16 +1488,16 @@
    "version": "2.1.2"
   },
   {
-   "ruta": "mods/blueprint-1.21.1-8.2.0.jar",
-   "url": "https://cdn.modrinth.com/data/VsM5EDoI/versions/FHOjk8Ez/blueprint-1.21.1-8.2.0.jar",
-   "sha1": "b947d5faef872a3f4c856a814c994d70f2065666",
-   "tamano": 1214507,
+   "ruta": "mods/blueprint-1.21.1-8.2.1.jar",
+   "url": "https://cdn.modrinth.com/data/VsM5EDoI/versions/V8XJpyQM/blueprint-1.21.1-8.2.1.jar",
+   "sha1": "ed8f5dfe26795e0f59f8c9156ca19feb9c7ef370",
+   "tamano": 1235612,
    "titulo": "Blueprint",
    "icono": "https://cdn.modrinth.com/data/VsM5EDoI/4b63af9de8986dabc0bbbb11b82a09709280a795_96.webp",
    "fuente": "modrinth",
    "proyectoId": "VsM5EDoI",
-   "versionId": "FHOjk8Ez",
-   "version": "8.2.0"
+   "versionId": "V8XJpyQM",
+   "version": "8.2.1"
   },
   {
    "ruta": "mods/bobby_reneoforged-5.2.4-0.4+mc1.21.jar",
@@ -1494,16 +1584,16 @@
    "version": "0.15.7"
   },
   {
-   "ruta": "mods/chloride-NEOFORGE-mc1.21.1-v2.0.0.jar",
-   "url": "https://cdn.modrinth.com/data/yD9qW65f/versions/r09BNHRI/chloride-NEOFORGE-mc1.21.1-v2.0.0.jar",
-   "sha1": "543d9f3a47e5a0cddb55d9bb0c6f5dab2e7ec733",
-   "tamano": 820472,
+   "ruta": "mods/chloride-NEOFORGE-mc1.21.1-v2.0.1.jar",
+   "url": "https://cdn.modrinth.com/data/yD9qW65f/versions/2VPCyYgU/chloride-NEOFORGE-mc1.21.1-v2.0.1.jar",
+   "sha1": "d06db58430a0560955214cbb54a7e1d7323676fa",
+   "tamano": 820565,
    "titulo": "(Sodium) Chloride",
    "icono": "https://cdn.modrinth.com/data/yD9qW65f/250a2ffc6d59e30d49aaaf65d62b94db5de80978_96.webp",
    "fuente": "modrinth",
    "proyectoId": "yD9qW65f",
-   "versionId": "r09BNHRI",
-   "version": "NEOFORGE-mc1.21.1-v2.0.0"
+   "versionId": "2VPCyYgU",
+   "version": "NEOFORGE-mc1.21.1-v2.0.1"
   },
   {
    "ruta": "mods/chunkloaders-1.2.9-neoforge-mc1.21.jar",
@@ -1524,6 +1614,7 @@
    "tamano": 674876,
    "titulo": "Chunks fade in",
    "icono": "https://cdn.modrinth.com/data/JaNmzvA8/df90fed5abc6586308d2f22c9e78adc653dc4cd5_96.webp",
+   "opcional": true,
    "fuente": "modrinth",
    "proyectoId": "JaNmzvA8",
    "versionId": "XmAhOrYE",
@@ -1686,18 +1777,6 @@
    "version": "1.21.0-1.3.8"
   },
   {
-   "ruta": "mods/cosmeticarmorreworkedforked-neoforge-1.21.1-0.0.4.jar",
-   "url": "https://cdn.modrinth.com/data/6cpT8CUC/versions/U6kExSSz/cosmeticarmorreworkedforked-neoforge-1.21.1-0.0.4.jar",
-   "sha1": "4f090e6cd4e43d003b1b0518f8f8d6ee30f3363a",
-   "tamano": 99299,
-   "titulo": "Cosmetic Armor Reworked Forked",
-   "icono": "https://cdn.modrinth.com/data/6cpT8CUC/7a253e2bd3626c531cdac7585f7f247afe31220e.png",
-   "fuente": "modrinth",
-   "proyectoId": "6cpT8CUC",
-   "versionId": "U6kExSSz",
-   "version": "1.21.1-0.0.4"
-  },
-  {
    "ruta": "mods/crampedness-1.21.1-neoforge-1.3.0.jar",
    "url": "https://cdn.modrinth.com/data/HNIOnMdJ/versions/FeBdaDiF/crampedness-1.21.1-neoforge-1.3.0.jar",
    "sha1": "cf0987db29c80a15d54acad93f3ad718a4434650",
@@ -1770,6 +1849,18 @@
    "version": "1.3.4-mc1.21.1"
   },
   {
+   "ruta": "mods/create_walking_steel-2.0.0.jar",
+   "url": "https://cdn.modrinth.com/data/YDfSQUPe/versions/yGMiYxKE/create_walking_steel-2.0.0.jar",
+   "sha1": "5384e96ee36cbf8cc80e51c56e1b3416daaa32bf",
+   "tamano": 434630,
+   "titulo": "Create : Walking steel",
+   "icono": "https://cdn.modrinth.com/data/YDfSQUPe/083bfc68c19bb4aa8ba34c604473ca94eb749d5b_96.webp",
+   "fuente": "modrinth",
+   "proyectoId": "YDfSQUPe",
+   "versionId": "yGMiYxKE",
+   "version": "2.0.0"
+  },
+  {
    "ruta": "mods/create_waystones_recipes-3.0.1.b.jar",
    "url": "https://cdn.modrinth.com/data/wQpKGqNJ/versions/KZ8x4j1W/create_waystones_recipes-3.0.1.b.jar",
    "sha1": "9f5aaac9552f4a2b2a80caf17555396ca472a72c",
@@ -1780,18 +1871,6 @@
    "proyectoId": "wQpKGqNJ",
    "versionId": "KZ8x4j1W",
    "version": "3.0.1.b"
-  },
-  {
-   "ruta": "mods/create_wizardry-1.21.1-0.5.1-pre1.jar",
-   "url": "https://cdn.modrinth.com/data/OeGdeWEj/versions/K1xkNKKf/create_wizardry-1.21.1-0.5.1-pre1.jar",
-   "sha1": "5aa96dd49136ea855ccdf441b606cc26fd88b927",
-   "tamano": 653145,
-   "titulo": "Create: Wizardry",
-   "icono": "https://cdn.modrinth.com/data/OeGdeWEj/c3a7a57658b5fc2a53709662ed6a39b3e6fcedc9_96.webp",
-   "fuente": "modrinth",
-   "proyectoId": "OeGdeWEj",
-   "versionId": "K1xkNKKf",
-   "version": "1.21.1-0.5.1-pre1"
   },
   {
    "ruta": "mods/createbetterfps-1.21.1-1.1.5.jar",
@@ -1890,16 +1969,16 @@
    "version": "9.5.1+1.21.1"
   },
   {
-   "ruta": "mods/diegesis-neoforge-1.21.1-1.0.0-beta.21.jar",
-   "url": "https://cdn.modrinth.com/data/pyljrXOa/versions/BmVVo8me/diegesis-neoforge-1.21.1-1.0.0-beta.21.jar",
-   "sha1": "c265c054d591129dfd973c8f6358deecdd0ecab1",
-   "tamano": 1421902,
+   "ruta": "mods/diegesis-neoforge-1.21.1-1.0.0-beta.22.jar",
+   "url": "https://cdn.modrinth.com/data/pyljrXOa/versions/R6bIM7wE/diegesis-neoforge-1.21.1-1.0.0-beta.22.jar",
+   "sha1": "8a200afdbbe2415c93ab0424e7f8c46d2ae8738c",
+   "tamano": 1433711,
    "titulo": "Diegesis",
    "icono": "https://cdn.modrinth.com/data/pyljrXOa/c0d5b07a2a47c4e7949e9496d6286370ef764a3b_96.webp",
    "fuente": "modrinth",
    "proyectoId": "pyljrXOa",
-   "versionId": "BmVVo8me",
-   "version": "1.0.0-beta.21+1.21.1-neoforge"
+   "versionId": "R6bIM7wE",
+   "version": "1.0.0-beta.22+1.21.1-neoforge"
   },
   {
    "ruta": "mods/doubledoors-1.21.1-7.5.jar",
@@ -1984,18 +2063,6 @@
    "proyectoId": "J9McOdzy",
    "versionId": "w9CLlrNR",
    "version": "2.1.1"
-  },
-  {
-   "ruta": "mods/emf_compat_iron_spells_neoforge_1.21.1_2.1.2.jar",
-   "url": "https://cdn.modrinth.com/data/rk0DMjc3/versions/Dj9LUZwM/emf_compat_iron_spells_neoforge_1.21.1_2.1.2.jar",
-   "sha1": "7dec63f31aada94369d898650148e424f28bd947",
-   "tamano": 104919,
-   "titulo": "EMF Compat: Iron's Spells 'n Spellbooks",
-   "icono": "https://cdn.modrinth.com/data/rk0DMjc3/765334c8936c8a0817f9295a4be12be121f5e322_96.webp",
-   "fuente": "modrinth",
-   "proyectoId": "rk0DMjc3",
-   "versionId": "Dj9LUZwM",
-   "version": "2.1.2"
   },
   {
    "ruta": "mods/emf_compat_quark_neoforge_1.21.1_1.1.1.jar",
@@ -2118,16 +2185,16 @@
    "version": "1.12.2"
   },
   {
-   "ruta": "mods/everycomp-1.21-2.11.63-neoforge.jar",
-   "url": "https://cdn.modrinth.com/data/eiktJyw1/versions/NCPNwLD0/everycomp-1.21-2.11.63-neoforge.jar",
-   "sha1": "dbc2127d918422f45fb066f2d192258e416b83b1",
-   "tamano": 2465177,
+   "ruta": "mods/everycomp-1.21-2.11.64-neoforge.jar",
+   "url": "https://cdn.modrinth.com/data/eiktJyw1/versions/GV6B3qaw/everycomp-1.21-2.11.64-neoforge.jar",
+   "sha1": "ec0e210b219c8fd97c7b3e720881baacfa8e48d9",
+   "tamano": 2466397,
    "titulo": "Every Compat (Wood Good)",
    "icono": "https://cdn.modrinth.com/data/eiktJyw1/393215399922d463680b679eacd27ea924b628a9_96.webp",
    "fuente": "modrinth",
    "proyectoId": "eiktJyw1",
-   "versionId": "NCPNwLD0",
-   "version": "1.21-2.11.63"
+   "versionId": "GV6B3qaw",
+   "version": "1.21-2.11.64"
   },
   {
    "ruta": "mods/explosiveenhancement-neoforge-1.21.1-1.2.0.jar",
@@ -2184,6 +2251,7 @@
    "tamano": 297568,
    "titulo": "Fancy Toasts | Better Advancements",
    "icono": "https://cdn.modrinth.com/data/eUziWqPC/845868e9551bd3b0c781dccbd0554da835589002_96.webp",
+   "opcional": true,
    "fuente": "modrinth",
    "proyectoId": "eUziWqPC",
    "versionId": "HrhpkAeU",
@@ -2260,18 +2328,6 @@
    "proyectoId": "uXXizFIs",
    "versionId": "x7kQWVju",
    "version": "7.0.3-neoforge"
-  },
-  {
-   "ruta": "mods/fish_n_ships-neoforge-1.21.1-1.1.2.jar",
-   "url": "https://cdn.modrinth.com/data/dBB5hLnG/versions/qZLctUnG/fish_n_ships-neoforge-1.21.1-1.1.2.jar",
-   "sha1": "3dd71ce86fd3f68029cceab0b9152088f20af05c",
-   "tamano": 1399606,
-   "titulo": "Fish 'N' Ships",
-   "icono": "https://cdn.modrinth.com/data/dBB5hLnG/e673af6f686afcc1bdc92ce8f0eec1adfe1db56d_96.webp",
-   "fuente": "modrinth",
-   "proyectoId": "dBB5hLnG",
-   "versionId": "qZLctUnG",
-   "version": "mc1.21.1-1.1.2-neoforge"
   },
   {
    "ruta": "mods/fishingreal-neoforge-1.21.1-1.9.1.jar",
@@ -2466,52 +2522,40 @@
    "version": "gpumemleakfix-1.21-1.8.jar"
   },
   {
-   "ruta": "mods/guardvillagers-2.4.12-1.21.1.jar",
-   "url": "https://cdn.modrinth.com/data/H1sntfo8/versions/JyXugpy2/guardvillagers-2.4.12-1.21.1.jar",
-   "sha1": "a817f2263e93aad5bdbe65eeafd2f27489b47ccf",
-   "tamano": 283407,
+   "ruta": "mods/guardvillagers-2.4.13-1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/H1sntfo8/versions/zRqiO7Nj/guardvillagers-2.4.13-1.21.1.jar",
+   "sha1": "62ed676c45f5a00eb872b0109229f66c16f4d9af",
+   "tamano": 283466,
    "titulo": "Guard Villagers",
    "icono": "https://cdn.modrinth.com/data/H1sntfo8/b95a237f1b05eb3aa8e27b16b756db99d327c37f_96.webp",
    "fuente": "modrinth",
    "proyectoId": "H1sntfo8",
-   "versionId": "JyXugpy2",
-   "version": "2.4.12"
+   "versionId": "zRqiO7Nj",
+   "version": "2.4.13"
   },
   {
-   "ruta": "mods/handson_delight-neoforge-1.21.1-1.8.0.jar",
-   "url": "https://cdn.modrinth.com/data/akw8BJFr/versions/afaHvoyQ/handson_delight-neoforge-1.21.1-1.8.0.jar",
-   "sha1": "572a383cfba66e2d074e7647c3c8aa7daf8e9aa8",
-   "tamano": 2105685,
+   "ruta": "mods/handson_delight-neoforge-1.21.1-1.9.0.jar",
+   "url": "https://cdn.modrinth.com/data/akw8BJFr/versions/c4xEMHT4/handson_delight-neoforge-1.21.1-1.9.0.jar",
+   "sha1": "3555e851f2d06494ad8ab37c732c094fdbb4fbf3",
+   "tamano": 2156444,
    "titulo": "Hands-On Delight",
    "icono": "https://cdn.modrinth.com/data/akw8BJFr/1cab907e2f90ea1f73c9202a6afdf7295d198bde_96.webp",
    "fuente": "modrinth",
    "proyectoId": "akw8BJFr",
-   "versionId": "afaHvoyQ",
-   "version": "1.8.0+1.21.1-neoforge"
+   "versionId": "c4xEMHT4",
+   "version": "1.9.0+1.21.1-neoforge"
   },
   {
-   "ruta": "mods/handson_vanilla-neoforge-1.21.1-1.2.7.jar",
-   "url": "https://cdn.modrinth.com/data/vXV0SE04/versions/yVJfbss9/handson_vanilla-neoforge-1.21.1-1.2.7.jar",
-   "sha1": "9e756d224ad08c71861e89d5e2b1cbe1c1305ce6",
-   "tamano": 669923,
+   "ruta": "mods/handson_vanilla-neoforge-1.21.1-1.2.8.jar",
+   "url": "https://cdn.modrinth.com/data/vXV0SE04/versions/2HFE4ZnB/handson_vanilla-neoforge-1.21.1-1.2.8.jar",
+   "sha1": "6532cd1f5f9de585e17565a694aa53ec1782ba4b",
+   "tamano": 676336,
    "titulo": "Hands-On Vanilla",
    "icono": "https://cdn.modrinth.com/data/vXV0SE04/9632e39b3ebcf8dafa8b6d88e18faab6da34a9b8_96.webp",
    "fuente": "modrinth",
    "proyectoId": "vXV0SE04",
-   "versionId": "yVJfbss9",
-   "version": "1.2.7+1.21.1-neoforge"
-  },
-  {
-   "ruta": "mods/hapi-neoforge-1.21.1-1.2.0.jar",
-   "url": "https://cdn.modrinth.com/data/yv9f5EAG/versions/TlIPCNXv/hapi-neoforge-1.21.1-1.2.0.jar",
-   "sha1": "019a67c180ecd3eab924cbbc7d9f089541ffdf9f",
-   "tamano": 696483,
-   "titulo": "Hybrid API [HAPI]",
-   "icono": "https://cdn.modrinth.com/data/yv9f5EAG/0ea26f0c99f77597e7ffb6d18caff1d485e75035_96.webp",
-   "fuente": "modrinth",
-   "proyectoId": "yv9f5EAG",
-   "versionId": "TlIPCNXv",
-   "version": "mc1.21.1-1.2.0-neoforge"
+   "versionId": "2HFE4ZnB",
+   "version": "1.2.8+1.21.1-neoforge"
   },
   {
    "ruta": "mods/iChunUtil-1.21-NeoForge-1.0.3.jar",
@@ -2574,16 +2618,16 @@
    "version": "neoforge-1.21.1-1.0.18"
   },
   {
-   "ruta": "mods/immersiveoverlays-1.8.7+1.21.1-neoforge.jar",
-   "url": "https://cdn.modrinth.com/data/PKoLkD98/versions/G9Y9CxGY/immersiveoverlays-1.8.7%2B1.21.1-neoforge.jar",
-   "sha1": "eca9c1c69c88d4801d733c61782c871926c7fda5",
-   "tamano": 691665,
+   "ruta": "mods/immersiveoverlays-1.8.9+1.21.1-neoforge.jar",
+   "url": "https://cdn.modrinth.com/data/PKoLkD98/versions/RHNCVivh/immersiveoverlays-1.8.9%2B1.21.1-neoforge.jar",
+   "sha1": "e07fd59daf370d532741f76f609b47a87417156a",
+   "tamano": 600204,
    "titulo": "Immersive Overlays",
    "icono": "https://cdn.modrinth.com/data/PKoLkD98/ccfa9d0ddbf9298948bbddfa07ecc29a315dcef1_96.webp",
    "fuente": "modrinth",
    "proyectoId": "PKoLkD98",
-   "versionId": "G9Y9CxGY",
-   "version": "1.8.7+1.21.1-neoforge"
+   "versionId": "RHNCVivh",
+   "version": "1.8.9+1.21.1-neoforge"
   },
   {
    "ruta": "mods/immersivewalk-1.0.3.jar",
@@ -2684,30 +2728,6 @@
    "version": "1.8.14-beta.1+1.21.1-neoforge"
   },
   {
-   "ruta": "mods/irons_lib-1.21.1-2.4.0.jar",
-   "url": "https://cdn.modrinth.com/data/9nfaJPtX/versions/26w23ufT/irons_lib-1.21.1-2.4.0.jar",
-   "sha1": "de1eda4fd210ac622ef8df8e3245366ca0da5491",
-   "tamano": 490515,
-   "titulo": "Iron's Lib",
-   "icono": "https://cdn.modrinth.com/data/9nfaJPtX/0141eb545faba9513512f751fd48d426b407a8ea_96.webp",
-   "fuente": "modrinth",
-   "proyectoId": "9nfaJPtX",
-   "versionId": "26w23ufT",
-   "version": "1.21.1-2.4.0"
-  },
-  {
-   "ruta": "mods/irons_spellbooks-1.21.1-3.16.4.jar",
-   "url": "https://cdn.modrinth.com/data/s4OWxYQQ/versions/Gzh2DpBL/irons_spellbooks-1.21.1-3.16.4.jar",
-   "sha1": "6a3758ab1861176cebe5fb0b3b536a0b3f678213",
-   "tamano": 13900016,
-   "titulo": "Iron's Spells 'n Spellbooks",
-   "icono": "https://cdn.modrinth.com/data/s4OWxYQQ/6a1f5c6adb434a6c56c1975af6f4fbde3ba907ff.png",
-   "fuente": "modrinth",
-   "proyectoId": "s4OWxYQQ",
-   "versionId": "Gzh2DpBL",
-   "version": "1.21.1-3.16.4"
-  },
-  {
    "ruta": "mods/item_descriptions-2.8.0+1.21.1-neoforge.jar",
    "url": "https://cdn.modrinth.com/data/UaizcMKP/versions/OrkSfQ0u/item_descriptions-2.8.0%2B1.21.1-neoforge.jar",
    "sha1": "fd8df1a7398539d66ecbcf406d22b8408d2d4808",
@@ -2762,16 +2782,16 @@
    "tamano": 5786
   },
   {
-   "ruta": "mods/knightlib-neoforge-1.21.1-2.1.0.jar",
-   "url": "https://cdn.modrinth.com/data/hAnl9nbm/versions/LAKm6ouZ/knightlib-neoforge-1.21.1-2.1.0.jar",
-   "sha1": "68271a2ed163636f4e8e1613853e4ee8748aa59a",
-   "tamano": 1179421,
+   "ruta": "mods/knightlib-neoforge-1.21.1-2.1.1.jar",
+   "url": "https://cdn.modrinth.com/data/hAnl9nbm/versions/xeWvVUMC/knightlib-neoforge-1.21.1-2.1.1.jar",
+   "sha1": "bea1432e60654c999d6fb08ebd4d19d9eb773f7e",
+   "tamano": 1179495,
    "titulo": "Knight Lib",
    "icono": "https://cdn.modrinth.com/data/hAnl9nbm/164599891b23b6cbdd241ed630e8a4b4d3400d63_96.webp",
    "fuente": "modrinth",
    "proyectoId": "hAnl9nbm",
-   "versionId": "LAKm6ouZ",
-   "version": "2.1.0"
+   "versionId": "xeWvVUMC",
+   "version": "2.1.1"
   },
   {
    "ruta": "mods/kotlinforforge-5.13.0-all.jar",
@@ -3086,28 +3106,28 @@
    "version": "5.28.0+mc1.21.1"
   },
   {
-   "ruta": "mods/modonomicon-1.21.1-neoforge-1.123.2.jar",
-   "url": "https://cdn.modrinth.com/data/692GClaE/versions/RKRESrQl/modonomicon-1.21.1-neoforge-1.123.2.jar",
-   "sha1": "84d3fdb72ff4abfeb8e06102cc56e1e289f55d1b",
-   "tamano": 2433732,
+   "ruta": "mods/modonomicon-1.21.1-neoforge-1.123.3.jar",
+   "url": "https://cdn.modrinth.com/data/692GClaE/versions/xX1jwjiI/modonomicon-1.21.1-neoforge-1.123.3.jar",
+   "sha1": "20b6a603f7cb23f81189bee63786220191851a99",
+   "tamano": 2434122,
    "titulo": "Modonomicon",
    "icono": "https://cdn.modrinth.com/data/692GClaE/2ff28ac59b51945e62f2680166dc8322f112be2c.png",
    "fuente": "modrinth",
    "proyectoId": "692GClaE",
-   "versionId": "RKRESrQl",
-   "version": "1.21.1-1.123.2"
+   "versionId": "xX1jwjiI",
+   "version": "1.21.1-1.123.3"
   },
   {
-   "ruta": "mods/moonlight-1.21.1-3.9.2-neoforge.jar",
-   "url": "https://cdn.modrinth.com/data/twkfQtEc/versions/GqMmkb57/moonlight-1.21.1-3.9.2-neoforge.jar",
-   "sha1": "b5d9f7f7ec820ba7757ff4982222a5805b8ae8ef",
-   "tamano": 2392620,
+   "ruta": "mods/moonlight-1.21.1-3.9.3-neoforge.jar",
+   "url": "https://cdn.modrinth.com/data/twkfQtEc/versions/QApXKOnl/moonlight-1.21.1-3.9.3-neoforge.jar",
+   "sha1": "861af69e68d5dfbf3ea1fd62a36ef96bcfbf3244",
+   "tamano": 2394264,
    "titulo": "Moonlight Lib",
    "icono": "https://cdn.modrinth.com/data/twkfQtEc/icon.png",
    "fuente": "modrinth",
    "proyectoId": "twkfQtEc",
-   "versionId": "GqMmkb57",
-   "version": "1.21.1-3.9.2"
+   "versionId": "QApXKOnl",
+   "version": "1.21.1-3.9.3"
   },
   {
    "ruta": "mods/more_sounds-1.21.x-0.3.0-beta.jar",
@@ -3116,6 +3136,7 @@
    "tamano": 697823,
    "titulo": "More Sounds",
    "icono": "https://cdn.modrinth.com/data/8jvcOd6S/86c114526a9c73fe085a5450488b309c9cdbc7ce_96.webp",
+   "opcional": true,
    "fuente": "modrinth",
    "proyectoId": "8jvcOd6S",
    "versionId": "s0FVNDXY",
@@ -3218,16 +3239,16 @@
    "version": "1.21.1-2.6-fabric+forge+neo"
   },
   {
-   "ruta": "mods/packed_packs-neoforge-2.4.0+1.21.1.jar",
-   "url": "https://cdn.modrinth.com/data/8Pq6Exn2/versions/U0FYRG2s/packed_packs-neoforge-2.4.0%2B1.21.1.jar",
-   "sha1": "bedaeb4075fe9283701cfb5e43dadc55e46ad4cd",
-   "tamano": 993283,
+   "ruta": "mods/packed_packs-neoforge-2.5.0+1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/8Pq6Exn2/versions/UbebVnvw/packed_packs-neoforge-2.5.0%2B1.21.1.jar",
+   "sha1": "f27eda12839fd901099c0cef6bff0b3370c4272d",
+   "tamano": 1000568,
    "titulo": "Packed Packs",
    "icono": "https://cdn.modrinth.com/data/8Pq6Exn2/ddfa6a6bc6bc282160fa92b70df711fab6948d01.png",
    "fuente": "modrinth",
    "proyectoId": "8Pq6Exn2",
-   "versionId": "U0FYRG2s",
-   "version": "2.4.0+1.21.1"
+   "versionId": "UbebVnvw",
+   "version": "2.5.0+1.21.1"
   },
   {
    "ruta": "mods/packetfixer-3.3.1-1.20.5-1.21.X-merged.jar",
@@ -3463,6 +3484,7 @@
    "tamano": 294837148,
    "titulo": "Reactive Music",
    "icono": "https://cdn.modrinth.com/data/Bqnfeesx/4d8c4ace219e095b5bebd156663ecd9db7e0c778_96.webp",
+   "opcional": true,
    "fuente": "modrinth",
    "proyectoId": "Bqnfeesx",
    "versionId": "bqvWqBAp",
@@ -3667,22 +3689,11 @@
    "tamano": 258077,
    "titulo": "Seamless Loading Screen ",
    "icono": "https://cdn.modrinth.com/data/TyTPFOiF/f475bd8fd316e8361b164b7bfa3f803a2a9cd82f_96.webp",
+   "opcional": true,
    "fuente": "modrinth",
    "proyectoId": "TyTPFOiF",
    "versionId": "lEeBiPTm",
    "version": "2.2.1+1.21"
-  },
-  {
-   "ruta": "mods/selling_bin-1.6-NEOFORGE-1.21.1.jar",
-   "url": "https://cdn.modrinth.com/data/niDbB1Li/versions/e5VBKVsh/selling_bin-1.6-NEOFORGE-1.21.1.jar",
-   "sha1": "6c67b55385cb029e77b96144a0ed530896450c79",
-   "tamano": 595102,
-   "titulo": "wd's Selling Bin",
-   "icono": "https://cdn.modrinth.com/data/niDbB1Li/f39bf37e5cef18bc3cbb1c81e9f8751915051f51_96.webp",
-   "fuente": "modrinth",
-   "proyectoId": "niDbB1Li",
-   "versionId": "e5VBKVsh",
-   "version": "1.6-NEOFORGE-1.21.1"
   },
   {
    "ruta": "mods/simulatedcoasters-0.1.6.jar",
@@ -3695,18 +3706,6 @@
    "proyectoId": "W1ZUfWdr",
    "versionId": "HQOOL6Do",
    "version": "0.1.6"
-  },
-  {
-   "ruta": "mods/skinlayers3d-neoforge-1.11.4-mc1.21.1.jar",
-   "url": "https://cdn.modrinth.com/data/zV5r3pPn/versions/GJTnQGfe/skinlayers3d-neoforge-1.11.4-mc1.21.1.jar",
-   "sha1": "d4864fac231ff3d360e08a82f06553c3f76de8a6",
-   "tamano": 1905514,
-   "titulo": "3D Skin Layers",
-   "icono": "https://cdn.modrinth.com/data/zV5r3pPn/ff7010d4ec0275609866c8b0f603b25e25949c08_96.webp",
-   "fuente": "modrinth",
-   "proyectoId": "zV5r3pPn",
-   "versionId": "GJTnQGfe",
-   "version": "1.11.4"
   },
   {
    "ruta": "mods/sliceanddice-4.3.4-neoforge.jar",
@@ -3799,6 +3798,7 @@
    "tamano": 204230,
    "titulo": "Sound Physics Remastered",
    "icono": "https://cdn.modrinth.com/data/qyVF9oeo/798fbfae58ec95ad51f3e1d522b43227306c326c.png",
+   "opcional": true,
    "fuente": "modrinth",
    "proyectoId": "qyVF9oeo",
    "versionId": "85fA7L1W",
@@ -3811,6 +3811,7 @@
    "tamano": 8732437,
    "titulo": "Sounds",
    "icono": "https://cdn.modrinth.com/data/ZouiUX7t/b6ae84ea14654245f58856722473afeddf72360c_96.webp",
+   "opcional": true,
    "fuente": "modrinth",
    "proyectoId": "ZouiUX7t",
    "versionId": "kti7i9SG",
@@ -3877,16 +3878,16 @@
    "version": "1.1.8-neoforge-mc1.21"
   },
   {
-   "ruta": "mods/supermartijn642corelib-1.1.26b-neoforge-mc1.21.jar",
-   "url": "https://cdn.modrinth.com/data/rOUBggPv/versions/Bmsxj5pY/supermartijn642corelib-1.1.26b-neoforge-mc1.21.jar",
-   "sha1": "ae2644cd4836e17b5ce8270d111b69e3c30c6035",
-   "tamano": 593501,
+   "ruta": "mods/supermartijn642corelib-1.1.27-neoforge-mc1.21.jar",
+   "url": "https://cdn.modrinth.com/data/rOUBggPv/versions/wKQxWsDV/supermartijn642corelib-1.1.27-neoforge-mc1.21.jar",
+   "sha1": "4fac9472cbc61d8999591198030b747127934ef5",
+   "tamano": 593897,
    "titulo": "SuperMartijn642's Core Lib",
    "icono": "https://cdn.modrinth.com/data/rOUBggPv/e745e719d7fe2aa0335d819ca9c97defbf2e0bcb_96.webp",
    "fuente": "modrinth",
    "proyectoId": "rOUBggPv",
-   "versionId": "Bmsxj5pY",
-   "version": "1.1.26b-neoforge-mc1.21"
+   "versionId": "wKQxWsDV",
+   "version": "1.1.27-neoforge-mc1.21"
   },
   {
    "ruta": "mods/supplementaries-1.21.1-4.1.4-neoforge.jar",
@@ -4045,6 +4046,18 @@
    "version": "touch_n_motion_neoforge_1.21.1_1.0.5.jar"
   },
   {
+   "ruta": "mods/tracks-neoforge-1.21.1-1.0.1.jar",
+   "url": "https://cdn.modrinth.com/data/iPv9VoMI/versions/V4hhNZeU/tracks-neoforge-1.21.1-1.0.1.jar",
+   "sha1": "cccd208606d7ac33f483e1e8a237092712a1a2c0",
+   "tamano": 166455,
+   "titulo": "Create: Tracks",
+   "icono": "https://cdn.modrinth.com/data/iPv9VoMI/f47373b8c2634d1efdf095470435eae3c0d80e37_96.webp",
+   "fuente": "modrinth",
+   "proyectoId": "iPv9VoMI",
+   "versionId": "V4hhNZeU",
+   "version": "1.0.1"
+  },
+  {
    "ruta": "mods/translatorpp-2.6.1+neoforge-1.21.0-4.jar",
    "url": "https://cdn.modrinth.com/data/Bl9j6Jsi/versions/PNkyIQqg/translatorpp-2.6.1%2Bneoforge-1.21.0-4.jar",
    "sha1": "bc5c0521ee4f1176824e851c7cd5b665b4aaa68b",
@@ -4195,6 +4208,7 @@
    "tamano": 33416,
    "titulo": "Windy",
    "icono": "https://cdn.modrinth.com/data/EwYg6C78/2114520e253341130a8edf3ee2c5be61e0b7103a_96.webp",
+   "opcional": true,
    "fuente": "modrinth",
    "proyectoId": "EwYg6C78",
    "versionId": "xcBfBf8H",
@@ -4840,8 +4854,8 @@
   }
  ],
  "config": {
-  "url": "https://github.com/PTheNOfficial/merc-modpacks/releases/download/pack-michinners/6e7821fa0417688f97e27dd490e44288a3e0ebb3.tgz",
-  "sha1": "6e7821fa0417688f97e27dd490e44288a3e0ebb3",
-  "tamano": 668958
+  "url": "https://github.com/PTheNOfficial/merc-modpacks/releases/download/pack-michinners/d60540090d425b64e205820bee055102554acfe0.tgz",
+  "sha1": "d60540090d425b64e205820bee055102554acfe0",
+  "tamano": 686950
  }
 }
