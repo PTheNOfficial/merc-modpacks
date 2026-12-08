@@ -7,9 +7,9 @@
   "type": "neoforge",
   "version": "21.1.259"
  },
- "revision": 7,
- "actualizado": "2026-12-08T15:38:49.871Z",
- "nota": "hotfix",
+ "revision": 8,
+ "actualizado": "2026-12-08T20:55:02.633Z",
+ "nota": "Actualizado Punchy & Entity Culling",
  "estricto": true,
  "servidor": null,
  "archivos": [
@@ -133,15 +133,10 @@
    "version": "1.4.0"
   },
   {
-   "ruta": "mods/Cellphone-neoforge-1.21.1.jar",
-   "url": "https://github.com/procy00fr-source/merc-modpacks/releases/download/mods-propios/2a1c3981acacb24d2d31d46a29615a3df8bc4a69.jar",
-   "sha1": "2a1c3981acacb24d2d31d46a29615a3df8bc4a69",
-   "tamano": 2278131,
-   "titulo": "Cellphone",
-   "fuente": "propio",
-   "proyectoId": "procy00fr-source/cellphone",
-   "versionId": "2a1c3981acacb24d2d31d46a29615a3df8bc4a69",
-   "version": "2.5.0"
+   "ruta": "mods/Cellphone-neoforge-1.21.1-3.0.5.jar",
+   "url": "https://github.com/PTheNOfficial/merc-modpacks/releases/download/pack-michinners/aff749068278359bda6cf64c52de65c9d471793b.jar",
+   "sha1": "aff749068278359bda6cf64c52de65c9d471793b",
+   "tamano": 5848441
   },
   {
    "ruta": "mods/ChatImpressiveAnimation-neoforge-1.6.0+mc1.21.5.jar",
@@ -352,16 +347,16 @@
    "version": "1.21.1-3.4.0-neoforge"
   },
   {
-   "ruta": "mods/ExtremeSoundMuffler-3.57_NeoForge-1.21.jar",
-   "url": "https://cdn.modrinth.com/data/5IIKsxiL/versions/nUCCmquN/ExtremeSoundMuffler-3.57_NeoForge-1.21.jar",
-   "sha1": "c9f51a7a057230ae06ca1e830cad2752dcbfd08b",
-   "tamano": 270493,
+   "ruta": "mods/ExtremeSoundMuffler-4.06_NeoForge-1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/5IIKsxiL/versions/Uuyanr4f/ExtremeSoundMuffler-4.06_NeoForge-1.21.1.jar",
+   "sha1": "5feb377e7d15f74281c939bc5a49bbdc08ce7b5f",
+   "tamano": 223252,
    "titulo": "Extreme sound muffler",
    "icono": "https://cdn.modrinth.com/data/5IIKsxiL/16e3fd2ee3296e4fc9503df05b73b42011f5505c_96.webp",
    "fuente": "modrinth",
    "proyectoId": "5IIKsxiL",
-   "versionId": "nUCCmquN",
-   "version": "3.57-1.21.1"
+   "versionId": "Uuyanr4f",
+   "version": "4.06-1.21.1"
   },
   {
    "ruta": "mods/FarmersDelight-1.21.1-1.3.4.jar",
@@ -2161,16 +2156,16 @@
    "version": "entity_texture_features-7.2.8-1.21-neoforge.jar"
   },
   {
-   "ruta": "mods/entityculling-neoforge-1.12.2-mc1.21.1.jar",
-   "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/8uamSG2K/entityculling-neoforge-1.12.2-mc1.21.1.jar",
-   "sha1": "c99da414f58cf75b97a9e6f0f688a12e3b6ae01b",
-   "tamano": 1524256,
+   "ruta": "mods/entityculling-neoforge-1.12.3-mc1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/pp9lpd91/entityculling-neoforge-1.12.3-mc1.21.1.jar",
+   "sha1": "70b0e98f8f44c7b2d00d9249a2c88b07ae2cf604",
+   "tamano": 1526850,
    "titulo": "Entity Culling",
    "icono": "https://cdn.modrinth.com/data/NNAgCjsB/7873452d6cede4daed12da3d7d8c193ab88b4fd6_96.webp",
    "fuente": "modrinth",
    "proyectoId": "NNAgCjsB",
-   "versionId": "8uamSG2K",
-   "version": "1.12.2"
+   "versionId": "pp9lpd91",
+   "version": "1.12.3"
   },
   {
    "ruta": "mods/everycomp-1.21-2.11.64-neoforge.jar",
@@ -3370,16 +3365,16 @@
    "version": "1.0.0"
   },
   {
-   "ruta": "mods/punchy-3.2b-neoforge-1.21.1.jar",
-   "url": "https://cdn.modrinth.com/data/8aoMKplv/versions/aVZEe0j8/punchy-3.2b-neoforge-1.21.1.jar",
-   "sha1": "a334fcb563a4a6a283305669ba5c9e8fbc7f6764",
-   "tamano": 4523878,
+   "ruta": "mods/punchy-3.2c-neoforge-1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/8aoMKplv/versions/UdhuOSin/punchy-3.2c-neoforge-1.21.1.jar",
+   "sha1": "531ec97da41bab8212ba3dbae4525bfea9e908be",
+   "tamano": 4196618,
    "titulo": "Punchy!",
    "icono": "https://cdn.modrinth.com/data/8aoMKplv/a9171ec026d659ccad5c3dff6fdfc80259d63e09.gif",
    "fuente": "modrinth",
    "proyectoId": "8aoMKplv",
-   "versionId": "aVZEe0j8",
-   "version": "3.2b"
+   "versionId": "UdhuOSin",
+   "version": "3.2c"
   },
   {
    "ruta": "mods/puzzle-neoforge-2.3.0+1.21.1.jar",
@@ -4437,6 +4432,18 @@
    "version": "3.0"
   },
   {
+   "ruta": "resourcepacks/Refined Torches 2.2.zip",
+   "url": "https://cdn.modrinth.com/data/M6aa729D/versions/56FHonhE/Refined%20Torches%202.2.zip",
+   "sha1": "76b9672435ecb1a4b0691e9988e2a380e5c03078",
+   "tamano": 18820371,
+   "titulo": "Refined Torches",
+   "icono": "https://cdn.modrinth.com/data/M6aa729D/811a3c85129876141f5ad1dc9b72ee62c48ae485_96.webp",
+   "fuente": "modrinth",
+   "proyectoId": "M6aa729D",
+   "versionId": "56FHonhE",
+   "version": "2.2"
+  },
+  {
    "ruta": "resourcepacks/Refined Сreate Buckets PV.zip",
    "url": "https://cdn.modrinth.com/data/5m3ARu6i/versions/ByxDrT5M/Refined%20%D0%A1reate%20Buckets%20PV.zip",
    "sha1": "62a657d70f30286dfaf272a9529d9ac50a0330c4",
@@ -4581,18 +4588,6 @@
    "version": "2.2"
   },
   {
-   "ruta": "resourcepacks/refined torches 2.1.zip",
-   "url": "https://cdn.modrinth.com/data/M6aa729D/versions/e7EW6ibn/refined%20torches%202.1.zip",
-   "sha1": "c54c37df63e0419ec2b834a67f256cd59ecbb2e4",
-   "tamano": 1704477,
-   "titulo": "Refined Torches",
-   "icono": "https://cdn.modrinth.com/data/M6aa729D/811a3c85129876141f5ad1dc9b72ee62c48ae485_96.webp",
-   "fuente": "modrinth",
-   "proyectoId": "M6aa729D",
-   "versionId": "e7EW6ibn",
-   "version": "2.1"
-  },
-  {
    "ruta": "resourcepacks/sunbathing-v1.11.zip",
    "url": "https://cdn.modrinth.com/data/YSIJ1xkc/versions/BCBPz0lY/sunbathing-v1.11.zip",
    "sha1": "f4710fd00269ab017282edcbe8872f22d565765e",
@@ -4701,17 +4696,17 @@
    "version": "1.21_R2"
   },
   {
-   "ruta": "shaderpacks/BSL_v10.1.8.zip",
-   "url": "https://cdn.modrinth.com/data/Q1vvjJYV/versions/Y68yiql9/BSL_v10.1.8.zip",
-   "sha1": "e89818c8827d0131c102fb480c3c3446624db0df",
-   "tamano": 1134153,
+   "ruta": "shaderpacks/BSL_v10.1.9.zip",
+   "url": "https://cdn.modrinth.com/data/Q1vvjJYV/versions/UOovZBcu/BSL_v10.1.9.zip",
+   "sha1": "ca1e7c1ca62e131dec5fc2955f103066be92e92d",
+   "tamano": 1137645,
    "titulo": "BSL Shaders",
    "icono": "https://cdn.modrinth.com/data/Q1vvjJYV/2a611a3cb434fb52fb81fa5dace13c5d8b67e55d_96.webp",
    "opcional": true,
    "fuente": "modrinth",
    "proyectoId": "Q1vvjJYV",
-   "versionId": "Y68yiql9",
-   "version": "10.1.8"
+   "versionId": "UOovZBcu",
+   "version": "10.1.9"
   },
   {
    "ruta": "shaderpacks/Bliss_v2.1.2_(Chocapic13_Shaders_edit).zip",
@@ -4806,8 +4801,8 @@
   }
  ],
  "config": {
-  "url": "https://github.com/PTheNOfficial/merc-modpacks/releases/download/pack-michinners/fcf95968390e8adca9048beb023e99f4f738235f.tgz",
-  "sha1": "fcf95968390e8adca9048beb023e99f4f738235f",
-  "tamano": 686899
+  "url": "https://github.com/PTheNOfficial/merc-modpacks/releases/download/pack-michinners/53ace4f976d41836e0ced159d85eeafa99db11d8.tgz",
+  "sha1": "53ace4f976d41836e0ced159d85eeafa99db11d8",
+  "tamano": 687275
  }
 }
