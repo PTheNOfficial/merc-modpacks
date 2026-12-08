@@ -7,9 +7,9 @@
   "type": "neoforge",
   "version": "21.1.259"
  },
- "revision": 5,
- "actualizado": "2026-12-07T18:30:00.140Z",
- "nota": "Removed Waystones (es un mod demasiado op)",
+ "revision": 6,
+ "actualizado": "2026-12-08T13:54:17.647Z",
+ "nota": "No me acuerdo pero ya está creo",
  "estricto": true,
  "servidor": null,
  "archivos": [
@@ -490,16 +490,16 @@
    "version": "1.8.17"
   },
   {
-   "ruta": "mods/Jade-1.21.1-NeoForge-15.10.6.jar",
-   "url": "https://cdn.modrinth.com/data/nvQzSEkH/versions/eYz2YBGT/Jade-1.21.1-NeoForge-15.10.6.jar",
-   "sha1": "88ee316e68900080b017f60c12162e2731924cf8",
-   "tamano": 726853,
+   "ruta": "mods/Jade-1.21.1-NeoForge-15.11.0.jar",
+   "url": "https://cdn.modrinth.com/data/nvQzSEkH/versions/j3kLnyzH/Jade-1.21.1-NeoForge-15.11.0.jar",
+   "sha1": "10a85359f85e38b8e6fcbff4717c5c2a7c9494bf",
+   "tamano": 738061,
    "titulo": "Jade 🔍",
    "icono": "https://cdn.modrinth.com/data/nvQzSEkH/b04217bc2b7dc524c4d12f81ff42cc1cefb9b0fc_96.webp",
    "fuente": "modrinth",
    "proyectoId": "nvQzSEkH",
-   "versionId": "eYz2YBGT",
-   "version": "15.10.6+neoforge"
+   "versionId": "j3kLnyzH",
+   "version": "15.11.0+neoforge"
   },
   {
    "ruta": "mods/JadeAddons-1.21.1-NeoForge-6.1.2.jar",
@@ -863,16 +863,16 @@
    "version": "4.1-489"
   },
   {
-   "ruta": "mods/Quick Skin - NeoForge - 1.21.1-5.0.2.jar",
-   "url": "https://cdn.modrinth.com/data/zAIE84Ch/versions/Y863HK0w/Quick%20Skin%20-%20NeoForge%20-%201.21.1-5.0.2.jar",
-   "sha1": "bd9b28fe28b5ec369748a7063a596e34b7e5ab61",
-   "tamano": 6170718,
+   "ruta": "mods/Quick Skin - NeoForge - 1.21.1-5.0.3.jar",
+   "url": "https://cdn.modrinth.com/data/zAIE84Ch/versions/l1800Ggq/Quick%20Skin%20-%20NeoForge%20-%201.21.1-5.0.3.jar",
+   "sha1": "652dbeb2ade5b711437999c0d68e208d9dbe9e72",
+   "tamano": 6207168,
    "titulo": "Quick Skin",
    "icono": "https://cdn.modrinth.com/data/zAIE84Ch/3577bbf157f712883a6ac9b659b377f096ce7926.gif",
    "fuente": "modrinth",
    "proyectoId": "zAIE84Ch",
-   "versionId": "Y863HK0w",
-   "version": "mc1.21.1-v5.0.2-neoforge"
+   "versionId": "l1800Ggq",
+   "version": "mc1.21.1-v5.0.3-neoforge"
   },
   {
    "ruta": "mods/Reactions-neoforge-0.9.3+1.21.1.jar",
@@ -1260,16 +1260,16 @@
    "version": "13.0.12+neoforge"
   },
   {
-   "ruta": "mods/asphodel_api-1.4.2+1.21.1-neoforge.jar",
-   "url": "https://cdn.modrinth.com/data/ZLBHdIxU/versions/Y0SQknC2/asphodel_api-1.4.2%2B1.21.1-neoforge.jar",
-   "sha1": "a5ca106c7097acd833832a3bf5b6d6a97dfb6a9a",
-   "tamano": 438407,
+   "ruta": "mods/asphodel_api-1.4.3+1.21.1-neoforge.jar",
+   "url": "https://cdn.modrinth.com/data/ZLBHdIxU/versions/4LBSnhrb/asphodel_api-1.4.3%2B1.21.1-neoforge.jar",
+   "sha1": "d4680c75bf1f6bfdf058898e2e744286bf5ba103",
+   "tamano": 438980,
    "titulo": "Asphodel API",
    "icono": "https://cdn.modrinth.com/data/ZLBHdIxU/c39dfc87f37d798d6186afab710b8e7aaa54d554_96.webp",
    "fuente": "modrinth",
    "proyectoId": "ZLBHdIxU",
-   "versionId": "Y0SQknC2",
-   "version": "1.4.2+1.21.1-neoforge"
+   "versionId": "4LBSnhrb",
+   "version": "1.4.3+1.21.1-neoforge"
   },
   {
    "ruta": "mods/astemirlib_re-1.21.1-forge-1.2.988-SNAPSHOT.jar",
@@ -1608,17 +1608,17 @@
    "version": "1.2.9-neoforge-mc1.21"
   },
   {
-   "ruta": "mods/chunksfadein-neoforge-3.0.26-1.21.jar",
-   "url": "https://cdn.modrinth.com/data/JaNmzvA8/versions/XmAhOrYE/chunksfadein-neoforge-3.0.26-1.21.jar",
-   "sha1": "2544c305a682f29fe170564582a77121365833fd",
-   "tamano": 674876,
+   "ruta": "mods/chunksfadein-neoforge-3.0.30-1.21.jar",
+   "url": "https://cdn.modrinth.com/data/JaNmzvA8/versions/QEJbupfX/chunksfadein-neoforge-3.0.30-1.21.jar",
+   "sha1": "630cdc11f649cfecf50acff5a5affc23414a3015",
+   "tamano": 676823,
    "titulo": "Chunks fade in",
    "icono": "https://cdn.modrinth.com/data/JaNmzvA8/df90fed5abc6586308d2f22c9e78adc653dc4cd5_96.webp",
    "opcional": true,
    "fuente": "modrinth",
    "proyectoId": "JaNmzvA8",
-   "versionId": "XmAhOrYE",
-   "version": "v3.0.26-1.21-neoforge"
+   "versionId": "QEJbupfX",
+   "version": "v3.0.30-1.21-neoforge"
   },
   {
    "ruta": "mods/cinematiczoom-1.0.0-1.21.1.jar",
@@ -2402,16 +2402,16 @@
    "version": "ftb-library-neoforge-2101.1.41.jar"
   },
   {
-   "ruta": "mods/ftb-quests-neoforge-2101.1.39.jar",
-   "url": "https://edge.forgecdn.net/files/9650/792/ftb-quests-neoforge-2101.1.39.jar",
-   "sha1": "d5a0de6ad0517fd843ea830b49b06287c0686906",
-   "tamano": 1670999,
+   "ruta": "mods/ftb-quests-neoforge-2101.1.41.jar",
+   "url": "https://edge.forgecdn.net/files/10134/835/ftb-quests-neoforge-2101.1.41.jar",
+   "sha1": "775d2baf1de8005db76b89dc88c8de566f535729",
+   "tamano": 1748472,
    "titulo": "FTB Quests (NeoForge)",
    "icono": "https://media.forgecdn.net/avatars/thumbnails/972/571/256/256/638474884805475097.png",
    "fuente": "curseforge",
    "proyectoId": "289412",
-   "versionId": "9650792",
-   "version": "ftb-quests-neoforge-2101.1.39.jar"
+   "versionId": "10134835",
+   "version": "ftb-quests-neoforge-2101.1.41.jar"
   },
   {
    "ruta": "mods/ftb-teams-neoforge-2101.1.12.jar",
@@ -2426,16 +2426,16 @@
    "version": "ftb-teams-neoforge-2101.1.12.jar"
   },
   {
-   "ruta": "mods/ftb-xmod-compat-neoforge-21.1.14.jar",
-   "url": "https://edge.forgecdn.net/files/9344/504/ftb-xmod-compat-neoforge-21.1.14.jar",
-   "sha1": "8dc3db7b8aa93eabac54237c5d53bfea15f92ba5",
-   "tamano": 149952,
+   "ruta": "mods/ftb-xmod-compat-neoforge-21.1.15.jar",
+   "url": "https://edge.forgecdn.net/files/10118/842/ftb-xmod-compat-neoforge-21.1.15.jar",
+   "sha1": "8c5fe7c6f070ef82603a9a95ee84bd6bfac4e38f",
+   "tamano": 156168,
    "titulo": "FTB XMod Compat",
    "icono": "https://media.forgecdn.net/avatars/thumbnails/850/409/256/256/638251965015898859.png",
    "fuente": "curseforge",
    "proyectoId": "889915",
-   "versionId": "9344504",
-   "version": "ftb-xmod-compat-neoforge-21.1.14.jar"
+   "versionId": "10118842",
+   "version": "ftb-xmod-compat-neoforge-21.1.15.jar"
   },
   {
    "ruta": "mods/fwa+1.21.1-neoforge-1.3.10.jar",
@@ -2794,16 +2794,16 @@
    "version": "5.13.0"
   },
   {
-   "ruta": "mods/lambdynamiclights-4.8.11+1.21.1.jar",
-   "url": "https://cdn.modrinth.com/data/yBW8D80W/versions/ksaGCvSu/lambdynamiclights-4.8.11%2B1.21.1.jar",
-   "sha1": "7b5afc75a094b4e8a7118f9856eec959b10f2422",
-   "tamano": 2023375,
+   "ruta": "mods/lambdynamiclights-4.8.12+1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/yBW8D80W/versions/bOIG2u1l/lambdynamiclights-4.8.12%2B1.21.1.jar",
+   "sha1": "cd1eb6e8f291c73a8ab8c694634348a99b6678f3",
+   "tamano": 2023379,
    "titulo": "LambDynamicLights - Dynamic Lights",
    "icono": "https://cdn.modrinth.com/data/yBW8D80W/d4f5c3ff8df7caf024178b04eca6d69f95979cfe_96.webp",
    "fuente": "modrinth",
    "proyectoId": "yBW8D80W",
-   "versionId": "ksaGCvSu",
-   "version": "4.8.11+1.21.1"
+   "versionId": "bOIG2u1l",
+   "version": "4.8.12+1.21.1"
   },
   {
    "ruta": "mods/letsdo-foundation-neoforge-1.1.0.jar",
@@ -4818,8 +4818,8 @@
   }
  ],
  "config": {
-  "url": "https://github.com/PTheNOfficial/merc-modpacks/releases/download/pack-michinners/d60540090d425b64e205820bee055102554acfe0.tgz",
-  "sha1": "d60540090d425b64e205820bee055102554acfe0",
-  "tamano": 686950
+  "url": "https://github.com/PTheNOfficial/merc-modpacks/releases/download/pack-michinners/fcf95968390e8adca9048beb023e99f4f738235f.tgz",
+  "sha1": "fcf95968390e8adca9048beb023e99f4f738235f",
+  "tamano": 686899
  }
 }
