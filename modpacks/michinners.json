@@ -7,9 +7,9 @@
   "type": "neoforge",
   "version": "21.1.259"
  },
- "revision": 9,
- "actualizado": "2026-12-08T21:04:40.799Z",
- "nota": "okokokokokokok",
+ "revision": 10,
+ "actualizado": "2026-12-08T21:36:03.789Z",
+ "nota": "Removed bionics",
  "estricto": true,
  "servidor": null,
  "archivos": [
@@ -1878,18 +1878,6 @@
    "proyectoId": "GWp4jCJj",
    "versionId": "bOiDu0LS",
    "version": "5.11.7"
-  },
-  {
-   "ruta": "mods/createbionics-2.5.3.jar",
-   "url": "https://cdn.modrinth.com/data/lCwu0vBo/versions/wYmKaaKa/createbionics-2.5.3.jar",
-   "sha1": "09278bdd425a5af3682d7386a387f2a5b0dd4162",
-   "tamano": 5299649,
-   "titulo": "Create: Bionics",
-   "icono": "https://cdn.modrinth.com/data/lCwu0vBo/344d6c258b80bfd09cc96ba202274a2ae95837fb_96.webp",
-   "fuente": "modrinth",
-   "proyectoId": "lCwu0vBo",
-   "versionId": "wYmKaaKa",
-   "version": "2.5.3"
   },
   {
    "ruta": "mods/createpropulsion-2.1.jar",
