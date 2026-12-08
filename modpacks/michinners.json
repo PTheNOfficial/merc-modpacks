@@ -7,9 +7,9 @@
   "type": "neoforge",
   "version": "21.1.259"
  },
- "revision": 6,
- "actualizado": "2026-12-08T13:54:17.647Z",
- "nota": "No me acuerdo pero ya está creo",
+ "revision": 7,
+ "actualizado": "2026-12-08T15:38:49.871Z",
+ "nota": "hotfix",
  "estricto": true,
  "servidor": null,
  "archivos": [
@@ -3215,18 +3215,6 @@
    "version": "1.1.0"
   },
   {
-   "ruta": "mods/orediscoverybroadcast-1.21.1-2.6.jar",
-   "url": "https://cdn.modrinth.com/data/T3yW5Gzn/versions/Jv8Mv5UI/orediscoverybroadcast-1.21.1-2.6.jar",
-   "sha1": "c8e4ce7af5944d904d545ed1c5320f9f10b19618",
-   "tamano": 67910,
-   "titulo": "Ore Discovery Broadcast",
-   "icono": "https://cdn.modrinth.com/data/T3yW5Gzn/060bb564a48248d44c385c0de622488d9390b47d_96.webp",
-   "fuente": "modrinth",
-   "proyectoId": "T3yW5Gzn",
-   "versionId": "Jv8Mv5UI",
-   "version": "1.21.1-2.6-fabric+forge+neo"
-  },
-  {
    "ruta": "mods/packed_packs-neoforge-2.5.0+1.21.1.jar",
    "url": "https://cdn.modrinth.com/data/8Pq6Exn2/versions/UbebVnvw/packed_packs-neoforge-2.5.0%2B1.21.1.jar",
    "sha1": "f27eda12839fd901099c0cef6bff0b3370c4272d",
@@ -3780,17 +3768,17 @@
    "version": "1.1.7"
   },
   {
-   "ruta": "mods/sound-physics-remastered-neoforge-1.21.1-1.5.2.jar",
-   "url": "https://cdn.modrinth.com/data/qyVF9oeo/versions/85fA7L1W/sound-physics-remastered-neoforge-1.21.1-1.5.2.jar",
-   "sha1": "f1903e867a71cbdc3078caf957372b9959482cfb",
-   "tamano": 204230,
+   "ruta": "mods/sound-physics-remastered-neoforge-1.21.1-1.5.5.jar",
+   "url": "https://cdn.modrinth.com/data/qyVF9oeo/versions/FzWntP3D/sound-physics-remastered-neoforge-1.21.1-1.5.5.jar",
+   "sha1": "e6e44dad18ace04a0fe7579a54af65a983a9b7bb",
+   "tamano": 207659,
    "titulo": "Sound Physics Remastered",
    "icono": "https://cdn.modrinth.com/data/qyVF9oeo/798fbfae58ec95ad51f3e1d522b43227306c326c.png",
    "opcional": true,
    "fuente": "modrinth",
    "proyectoId": "qyVF9oeo",
-   "versionId": "85fA7L1W",
-   "version": "neoforge-1.21.1-1.5.2"
+   "versionId": "FzWntP3D",
+   "version": "neoforge-1.21.1-1.5.5"
   },
   {
    "ruta": "mods/sounds-2.4.22+lts+1.21.1-neoforge.jar",
