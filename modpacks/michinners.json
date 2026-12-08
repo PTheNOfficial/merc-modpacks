@@ -7,9 +7,9 @@
   "type": "neoforge",
   "version": "21.1.259"
  },
- "revision": 8,
- "actualizado": "2026-12-08T20:55:02.633Z",
- "nota": "Actualizado Punchy & Entity Culling",
+ "revision": 9,
+ "actualizado": "2026-12-08T21:04:40.799Z",
+ "nota": "okokokokokokok",
  "estricto": true,
  "servidor": null,
  "archivos": [
@@ -133,10 +133,10 @@
    "version": "1.4.0"
   },
   {
-   "ruta": "mods/Cellphone-neoforge-1.21.1-3.0.5.jar",
-   "url": "https://github.com/PTheNOfficial/merc-modpacks/releases/download/pack-michinners/aff749068278359bda6cf64c52de65c9d471793b.jar",
-   "sha1": "aff749068278359bda6cf64c52de65c9d471793b",
-   "tamano": 5848441
+   "ruta": "mods/Cellphone-neoforge-1.21.1-3.0.7.jar",
+   "url": "https://github.com/PTheNOfficial/merc-modpacks/releases/download/pack-michinners/bc2a29c1ecc12cece712a9c5177e754821339eea.jar",
+   "sha1": "bc2a29c1ecc12cece712a9c5177e754821339eea",
+   "tamano": 5849892
   },
   {
    "ruta": "mods/ChatImpressiveAnimation-neoforge-1.6.0+mc1.21.5.jar",
@@ -4772,19 +4772,6 @@
    "proyectoId": "EpQFjzrQ",
    "versionId": "IsqhVpb8",
    "version": "3.9"
-  },
-  {
-   "ruta": "shaderpacks/VanillaPlus_v3.3.zip",
-   "url": "https://cdn.modrinth.com/data/EPsIYDj1/versions/U3rhmRqW/VanillaPlus_v3.3.zip",
-   "sha1": "e3e6d764cfb598fc4d0e62c6dd99f1211037ee38",
-   "tamano": 445002,
-   "titulo": "Vanilla Plus Shader",
-   "icono": "https://cdn.modrinth.com/data/EPsIYDj1/ebc9166345b79c602c18df0dc9f7c4c68d28e998_96.webp",
-   "opcional": true,
-   "fuente": "modrinth",
-   "proyectoId": "EPsIYDj1",
-   "versionId": "U3rhmRqW",
-   "version": "3.3"
   },
   {
    "ruta": "shaderpacks/photon_v1.4.zip",
