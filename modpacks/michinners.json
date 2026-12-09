@@ -7,9 +7,9 @@
   "type": "neoforge",
   "version": "21.1.259"
  },
- "revision": 11,
- "actualizado": "2026-12-08T21:40:55.997Z",
- "nota": "REMOVED GRAND TELEPORT",
+ "revision": 12,
+ "actualizado": "2026-12-09T01:38:28.886Z",
+ "nota": "Add Voice Chat & Actualizar Celular",
  "estricto": true,
  "servidor": null,
  "archivos": [
@@ -133,10 +133,10 @@
    "version": "1.4.0"
   },
   {
-   "ruta": "mods/Cellphone-neoforge-1.21.1-3.0.7.jar",
-   "url": "https://github.com/PTheNOfficial/merc-modpacks/releases/download/pack-michinners/bc2a29c1ecc12cece712a9c5177e754821339eea.jar",
-   "sha1": "bc2a29c1ecc12cece712a9c5177e754821339eea",
-   "tamano": 5849892
+   "ruta": "mods/Cellphone-neoforge-1.21.1-3.5.0.jar",
+   "url": "https://github.com/PTheNOfficial/merc-modpacks/releases/download/pack-michinners/8fc43fcdef871fc46260935fadea6867c6cb7455.jar",
+   "sha1": "8fc43fcdef871fc46260935fadea6867c6cb7455",
+   "tamano": 6104823
   },
   {
    "ruta": "mods/ChatImpressiveAnimation-neoforge-1.6.0+mc1.21.5.jar",
@@ -4083,6 +4083,18 @@
    "version": "1.2.0"
   },
   {
+   "ruta": "mods/voicechat-neoforge-1.21.1-2.6.27.jar",
+   "url": "https://cdn.modrinth.com/data/9eGKb6K1/versions/iR08ksVF/voicechat-neoforge-1.21.1-2.6.27.jar",
+   "sha1": "8aded3a22614a8e1641973623e7817dccea513fa",
+   "tamano": 4936802,
+   "titulo": "Simple Voice Chat",
+   "icono": "https://cdn.modrinth.com/data/9eGKb6K1/icon.png",
+   "fuente": "modrinth",
+   "proyectoId": "9eGKb6K1",
+   "versionId": "iR08ksVF",
+   "version": "neoforge-1.21.1-2.6.27"
+  },
+  {
    "ruta": "mods/wab-1.21.1-1.3.2.jar",
    "url": "https://cdn.modrinth.com/data/nWC3kyL3/versions/PY7QH8HR/wab-1.21.1-1.3.2.jar",
    "sha1": "67feffa9d6b8a74c4cac1e3858653fcbf33f69c8",
@@ -4770,8 +4782,8 @@
   }
  ],
  "config": {
-  "url": "https://github.com/PTheNOfficial/merc-modpacks/releases/download/pack-michinners/f3f4f894ef6928249f174b46ddd9818dd34571d5.tgz",
-  "sha1": "f3f4f894ef6928249f174b46ddd9818dd34571d5",
-  "tamano": 688740
+  "url": "https://github.com/PTheNOfficial/merc-modpacks/releases/download/pack-michinners/13863ff2665a4f7a0532f9c433d9ffadba313abe.tgz",
+  "sha1": "13863ff2665a4f7a0532f9c433d9ffadba313abe",
+  "tamano": 689199
  }
 }
