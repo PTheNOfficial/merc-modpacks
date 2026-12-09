@@ -7,9 +7,9 @@
   "type": "neoforge",
   "version": "21.1.259"
  },
- "revision": 14,
- "actualizado": "2026-12-09T14:49:15.449Z",
- "nota": "sdfafassfasfafsafas",
+ "revision": 15,
+ "actualizado": "2026-12-09T15:13:32.198Z",
+ "nota": "d",
  "estricto": true,
  "servidor": null,
  "archivos": [
@@ -133,10 +133,10 @@
    "version": "1.4.0"
   },
   {
-   "ruta": "mods/Cellphone-neoforge-1.21.1-3.7.0.jar",
-   "url": "https://github.com/PTheNOfficial/merc-modpacks/releases/download/pack-michinners/cd562f02dcc136a4a0a3fbb0341deba665c7a2cb.jar",
-   "sha1": "cd562f02dcc136a4a0a3fbb0341deba665c7a2cb",
-   "tamano": 8046243
+   "ruta": "mods/Cellphone-neoforge-1.21.1-3.7.2.jar",
+   "url": "https://github.com/PTheNOfficial/merc-modpacks/releases/download/pack-michinners/5c0ecc7771dd104f11ea3fa2075ea1d940e9159f.jar",
+   "sha1": "5c0ecc7771dd104f11ea3fa2075ea1d940e9159f",
+   "tamano": 8254515
   },
   {
    "ruta": "mods/ChatImpressiveAnimation-neoforge-1.6.0+mc1.21.5.jar",
@@ -2565,28 +2565,28 @@
    "version": "0.3.0+1.21.1"
   },
   {
-   "ruta": "mods/immersivedamageindicators-2.0.0+1.21.1-neoforge.jar",
-   "url": "https://cdn.modrinth.com/data/tTKSJOdG/versions/Phkoc3KH/immersivedamageindicators-2.0.0%2B1.21.1-neoforge.jar",
-   "sha1": "274f2c35b5deef772ed37b176f89d8d9bfe553cc",
-   "tamano": 79969,
+   "ruta": "mods/immersivedamageindicators-neoforge-1.0.0-1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/tTKSJOdG/versions/pGTwkb3r/immersivedamageindicators-neoforge-1.0.0-1.21.1.jar",
+   "sha1": "891ae8c6ac793f72bc74dfd34423f044c4967b9a",
+   "tamano": 247052,
    "titulo": "Immersive Damage Indicators",
    "icono": "https://cdn.modrinth.com/data/tTKSJOdG/1ee962d4d6428d9c76ab7b0d83b207e3b671c662_96.webp",
    "fuente": "modrinth",
    "proyectoId": "tTKSJOdG",
-   "versionId": "Phkoc3KH",
-   "version": "2.0.0+1.21.1-neoforge"
+   "versionId": "pGTwkb3r",
+   "version": "neoforge-1.21.1-1.0.0"
   },
   {
-   "ruta": "mods/immersivemessages-2.0.0+1.21.1-neoforge.jar",
-   "url": "https://cdn.modrinth.com/data/6xvrmbjn/versions/lBc23PZr/immersivemessages-2.0.0%2B1.21.1-neoforge.jar",
-   "sha1": "bb5d48fb10f4bd73744d8c887ef61ef64ae3a027",
-   "tamano": 1308454,
+   "ruta": "mods/immersivemessages-neoforge-1.0.18-1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/6xvrmbjn/versions/VMWHOnc1/immersivemessages-neoforge-1.0.18-1.21.1.jar",
+   "sha1": "b0f31d833ce76e9d57b5eb05bed1c34f61aaa7e7",
+   "tamano": 1278637,
    "titulo": "Immersive Messages API",
    "icono": "https://cdn.modrinth.com/data/6xvrmbjn/5b8bfbe8a7afa86c829c1ea06218dc6d12b7d03d_96.webp",
    "fuente": "modrinth",
    "proyectoId": "6xvrmbjn",
-   "versionId": "lBc23PZr",
-   "version": "2.0.0+1.21.1-neoforge"
+   "versionId": "VMWHOnc1",
+   "version": "neoforge-1.21.1-1.0.18"
   },
   {
    "ruta": "mods/immersiveoverlays-1.8.9+1.21.1-neoforge.jar",
