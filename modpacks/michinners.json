@@ -7,9 +7,9 @@
   "type": "neoforge",
   "version": "21.1.259"
  },
- "revision": 12,
- "actualizado": "2026-12-09T01:38:28.886Z",
- "nota": "Add Voice Chat & Actualizar Celular",
+ "revision": 13,
+ "actualizado": "2026-12-09T14:39:26.443Z",
+ "nota": "DSUHJFGAWIEUKJHFSDNB",
  "estricto": true,
  "servidor": null,
  "archivos": [
@@ -133,10 +133,10 @@
    "version": "1.4.0"
   },
   {
-   "ruta": "mods/Cellphone-neoforge-1.21.1-3.5.0.jar",
-   "url": "https://github.com/PTheNOfficial/merc-modpacks/releases/download/pack-michinners/8fc43fcdef871fc46260935fadea6867c6cb7455.jar",
-   "sha1": "8fc43fcdef871fc46260935fadea6867c6cb7455",
-   "tamano": 6104823
+   "ruta": "mods/Cellphone-neoforge-1.21.1-3.7.0.jar",
+   "url": "https://github.com/PTheNOfficial/merc-modpacks/releases/download/pack-michinners/cd562f02dcc136a4a0a3fbb0341deba665c7a2cb.jar",
+   "sha1": "cd562f02dcc136a4a0a3fbb0341deba665c7a2cb",
+   "tamano": 8046243
   },
   {
    "ruta": "mods/ChatImpressiveAnimation-neoforge-1.6.0+mc1.21.5.jar",
@@ -333,6 +333,12 @@
    "proyectoId": "OZBR5JT5",
    "versionId": "fSQSKhdF",
    "version": "v21.1.0-1.21.1-NeoForge"
+  },
+  {
+   "ruta": "mods/EventosMichin-neoforge-1.21.1-1.2.0.jar",
+   "url": "https://github.com/PTheNOfficial/merc-modpacks/releases/download/pack-michinners/19831800fb1e11b817fd30802bd53460c99a2afd.jar",
+   "sha1": "19831800fb1e11b817fd30802bd53460c99a2afd",
+   "tamano": 222008
   },
   {
    "ruta": "mods/ExplorersCompass-1.21.1-3.4.0-neoforge.jar",
@@ -1477,16 +1483,16 @@
    "version": "2.1.2"
   },
   {
-   "ruta": "mods/blueprint-1.21.1-8.2.1.jar",
-   "url": "https://cdn.modrinth.com/data/VsM5EDoI/versions/V8XJpyQM/blueprint-1.21.1-8.2.1.jar",
-   "sha1": "ed8f5dfe26795e0f59f8c9156ca19feb9c7ef370",
-   "tamano": 1235612,
+   "ruta": "mods/blueprint-1.21.1-8.2.2.jar",
+   "url": "https://cdn.modrinth.com/data/VsM5EDoI/versions/4uSapKaS/blueprint-1.21.1-8.2.2.jar",
+   "sha1": "574d1562cd31dcab77591cd53193a4eb57b080c6",
+   "tamano": 1232323,
    "titulo": "Blueprint",
    "icono": "https://cdn.modrinth.com/data/VsM5EDoI/4b63af9de8986dabc0bbbb11b82a09709280a795_96.webp",
    "fuente": "modrinth",
    "proyectoId": "VsM5EDoI",
-   "versionId": "V8XJpyQM",
-   "version": "8.2.1"
+   "versionId": "4uSapKaS",
+   "version": "8.2.2"
   },
   {
    "ruta": "mods/bobby_reneoforged-5.2.4-0.4+mc1.21.jar",
@@ -1573,16 +1579,16 @@
    "version": "0.15.7"
   },
   {
-   "ruta": "mods/chloride-NEOFORGE-mc1.21.1-v2.0.1.jar",
-   "url": "https://cdn.modrinth.com/data/yD9qW65f/versions/2VPCyYgU/chloride-NEOFORGE-mc1.21.1-v2.0.1.jar",
-   "sha1": "d06db58430a0560955214cbb54a7e1d7323676fa",
-   "tamano": 820565,
+   "ruta": "mods/chloride-NEOFORGE-mc1.21.1-v2.0.2.jar",
+   "url": "https://cdn.modrinth.com/data/yD9qW65f/versions/riILvsn8/chloride-NEOFORGE-mc1.21.1-v2.0.2.jar",
+   "sha1": "70a8912575331940c9170cb675772b57f12faa68",
+   "tamano": 820839,
    "titulo": "(Sodium) Chloride",
    "icono": "https://cdn.modrinth.com/data/yD9qW65f/250a2ffc6d59e30d49aaaf65d62b94db5de80978_96.webp",
    "fuente": "modrinth",
    "proyectoId": "yD9qW65f",
-   "versionId": "2VPCyYgU",
-   "version": "NEOFORGE-mc1.21.1-v2.0.1"
+   "versionId": "riILvsn8",
+   "version": "NEOFORGE-mc1.21.1-v2.0.2"
   },
   {
    "ruta": "mods/chunkloaders-1.2.9-neoforge-mc1.21.jar",
@@ -1622,16 +1628,16 @@
    "version": "1.0.0"
   },
   {
-   "ruta": "mods/cirrus-neoforge-1.21.1-1.4.2.jar",
-   "url": "https://cdn.modrinth.com/data/SJDzFJH7/versions/VHN0gvNp/cirrus-neoforge-1.21.1-1.4.2.jar",
-   "sha1": "508e123146c7d953739334def6e8200d2c10a2e8",
-   "tamano": 6486468,
+   "ruta": "mods/cirrus-neoforge-1.21.1-1.4.3.jar",
+   "url": "https://cdn.modrinth.com/data/SJDzFJH7/versions/l9RtrPVC/cirrus-neoforge-1.21.1-1.4.3.jar",
+   "sha1": "8e9f4b31b8380f47808dcce7817bc3e2aa0031e4",
+   "tamano": 6506080,
    "titulo": "Cirrus",
    "icono": "https://cdn.modrinth.com/data/SJDzFJH7/d71c242ef0053e5979117d1b0755e35671ee88fb_96.webp",
    "fuente": "modrinth",
    "proyectoId": "SJDzFJH7",
-   "versionId": "VHN0gvNp",
-   "version": "1.4.2"
+   "versionId": "l9RtrPVC",
+   "version": "1.4.3"
   },
   {
    "ruta": "mods/citadel-1.21.1-2.7.6.jar",
@@ -1682,16 +1688,16 @@
    "version": "15.0.140+neoforge"
   },
   {
-   "ruta": "mods/collective-1.21.1-8.88.jar",
-   "url": "https://cdn.modrinth.com/data/e0M1UDsY/versions/MOZ0Ulou/collective-1.21.1-8.88.jar",
-   "sha1": "5cd4ac6351641a06f70190af91c3d55a0f946c2a",
-   "tamano": 1634642,
+   "ruta": "mods/collective-1.21.1-8.89.jar",
+   "url": "https://cdn.modrinth.com/data/e0M1UDsY/versions/5J3uMr4R/collective-1.21.1-8.89.jar",
+   "sha1": "a4eca8ecf0ae7472d8096ba9aacc68bf95e20ef9",
+   "tamano": 1650605,
    "titulo": "Collective",
    "icono": "https://cdn.modrinth.com/data/e0M1UDsY/f5e4fe9ac298e2c14591920d6bda937c566accd0_96.webp",
    "fuente": "modrinth",
    "proyectoId": "e0M1UDsY",
-   "versionId": "MOZ0Ulou",
-   "version": "1.21.1-8.88-fabric+forge+neo"
+   "versionId": "5J3uMr4R",
+   "version": "1.21.1-8.89-fabric+forge+neo"
   },
   {
    "ruta": "mods/common-storage-lib-neoforge-1.21.1-0.0.10.jar",
@@ -2114,28 +2120,28 @@
    "version": "entity-view-distance-1.3.0-1.21-neo.jar"
   },
   {
-   "ruta": "mods/entity_model_features-3.3.15-1.21-neoforge.jar",
-   "url": "https://cdn.modrinth.com/data/4I1XuqiY/versions/x3RJQhU6/entity_model_features-3.3.15-1.21-neoforge.jar",
-   "sha1": "dc47ec09964e971e1125a2d2d3d47df7d800cb8a",
-   "tamano": 667184,
+   "ruta": "mods/entity_model_features-3.3.16-1.21-neoforge.jar",
+   "url": "https://cdn.modrinth.com/data/4I1XuqiY/versions/aGnXZLgh/entity_model_features-3.3.16-1.21-neoforge.jar",
+   "sha1": "9dc39cdc82d9aafc873674f066031eaa0da6da48",
+   "tamano": 675554,
    "titulo": "[EMF] Entity Model Features [Fabric & Forge]",
    "icono": "https://media.forgecdn.net/avatars/thumbnails/983/284/256/256/638491564386011875.png",
    "fuente": "modrinth",
    "proyectoId": "4I1XuqiY",
-   "versionId": "x3RJQhU6",
-   "version": "entity_model_features-3.3.15-1.21-neoforge.jar"
+   "versionId": "aGnXZLgh",
+   "version": "entity_model_features-3.3.16-1.21-neoforge.jar"
   },
   {
-   "ruta": "mods/entity_texture_features-7.2.8-1.21-neoforge.jar",
-   "url": "https://cdn.modrinth.com/data/BVzZfTc1/versions/POS2TzMU/entity_texture_features-7.2.8-1.21-neoforge.jar",
-   "sha1": "f783bb7fee47232bf71c1e47537b3918cb8ee65d",
-   "tamano": 818036,
+   "ruta": "mods/entity_texture_features-7.2.9-1.21-neoforge.jar",
+   "url": "https://cdn.modrinth.com/data/BVzZfTc1/versions/ds8cqZB1/entity_texture_features-7.2.9-1.21-neoforge.jar",
+   "sha1": "1a9aa04a0ea6ecb5df373da5e1ae4b9577b70f67",
+   "tamano": 819867,
    "titulo": "[ETF] Entity Texture Features - [Fabric & Forge]",
    "icono": "https://media.forgecdn.net/avatars/thumbnails/983/279/256/256/638491557830728907.png",
    "fuente": "modrinth",
    "proyectoId": "BVzZfTc1",
-   "versionId": "POS2TzMU",
-   "version": "entity_texture_features-7.2.8-1.21-neoforge.jar"
+   "versionId": "ds8cqZB1",
+   "version": "entity_texture_features-7.2.9-1.21-neoforge.jar"
   },
   {
    "ruta": "mods/entityculling-neoforge-1.12.3-mc1.21.1.jar",
@@ -2559,28 +2565,28 @@
    "version": "0.3.0+1.21.1"
   },
   {
-   "ruta": "mods/immersivedamageindicators-neoforge-1.0.0-1.21.1.jar",
-   "url": "https://cdn.modrinth.com/data/tTKSJOdG/versions/pGTwkb3r/immersivedamageindicators-neoforge-1.0.0-1.21.1.jar",
-   "sha1": "891ae8c6ac793f72bc74dfd34423f044c4967b9a",
-   "tamano": 247052,
+   "ruta": "mods/immersivedamageindicators-2.0.0+1.21.1-neoforge.jar",
+   "url": "https://cdn.modrinth.com/data/tTKSJOdG/versions/Phkoc3KH/immersivedamageindicators-2.0.0%2B1.21.1-neoforge.jar",
+   "sha1": "274f2c35b5deef772ed37b176f89d8d9bfe553cc",
+   "tamano": 79969,
    "titulo": "Immersive Damage Indicators",
    "icono": "https://cdn.modrinth.com/data/tTKSJOdG/1ee962d4d6428d9c76ab7b0d83b207e3b671c662_96.webp",
    "fuente": "modrinth",
    "proyectoId": "tTKSJOdG",
-   "versionId": "pGTwkb3r",
-   "version": "neoforge-1.21.1-1.0.0"
+   "versionId": "Phkoc3KH",
+   "version": "2.0.0+1.21.1-neoforge"
   },
   {
-   "ruta": "mods/immersivemessages-neoforge-1.0.18-1.21.1.jar",
-   "url": "https://cdn.modrinth.com/data/6xvrmbjn/versions/VMWHOnc1/immersivemessages-neoforge-1.0.18-1.21.1.jar",
-   "sha1": "b0f31d833ce76e9d57b5eb05bed1c34f61aaa7e7",
-   "tamano": 1278637,
+   "ruta": "mods/immersivemessages-2.0.0+1.21.1-neoforge.jar",
+   "url": "https://cdn.modrinth.com/data/6xvrmbjn/versions/lBc23PZr/immersivemessages-2.0.0%2B1.21.1-neoforge.jar",
+   "sha1": "bb5d48fb10f4bd73744d8c887ef61ef64ae3a027",
+   "tamano": 1308454,
    "titulo": "Immersive Messages API",
    "icono": "https://cdn.modrinth.com/data/6xvrmbjn/5b8bfbe8a7afa86c829c1ea06218dc6d12b7d03d_96.webp",
    "fuente": "modrinth",
    "proyectoId": "6xvrmbjn",
-   "versionId": "VMWHOnc1",
-   "version": "neoforge-1.21.1-1.0.18"
+   "versionId": "lBc23PZr",
+   "version": "2.0.0+1.21.1-neoforge"
   },
   {
    "ruta": "mods/immersiveoverlays-1.8.9+1.21.1-neoforge.jar",
@@ -2999,16 +3005,16 @@
    "version": "2.2.1-neoforge+1.21.1"
   },
   {
-   "ruta": "mods/mezz_config-1.21.1-neoforge-0.7.1-standalone.jar",
-   "url": "https://cdn.modrinth.com/data/7tEfOcA7/versions/V6oWFnxW/mezz_config-1.21.1-neoforge-0.7.1-standalone.jar",
-   "sha1": "2382e29c9a0f44d4f4b9baa4cb3f6a356e048e60",
-   "tamano": 347249,
+   "ruta": "mods/mezz_config-1.21.1-neoforge-0.7.3-standalone.jar",
+   "url": "https://cdn.modrinth.com/data/7tEfOcA7/versions/20M07wi0/mezz_config-1.21.1-neoforge-0.7.3-standalone.jar",
+   "sha1": "8ea0f578e4554ac5283ad33accfe0eb145a4e910",
+   "tamano": 347845,
    "titulo": "MezzConfig",
    "icono": "https://cdn.modrinth.com/data/7tEfOcA7/afd8afef2372805ff11f89425284129eebf87a1c_96.webp",
    "fuente": "modrinth",
    "proyectoId": "7tEfOcA7",
-   "versionId": "V6oWFnxW",
-   "version": "0.7.1"
+   "versionId": "20M07wi0",
+   "version": "0.7.3"
   },
   {
    "ruta": "mods/midnightlib-neoforge-1.10.0+1.21.1.jar",
@@ -3444,16 +3450,16 @@
    "version": "1.3.5+1.21.1-neoforge"
   },
   {
-   "ruta": "mods/redirected-neoforge-1.0.0-1.21.1.jar",
-   "url": "https://cdn.modrinth.com/data/hhnR8xqU/versions/B9DLRbbX/redirected-neoforge-1.0.0-1.21.1.jar",
-   "sha1": "2704eeefedf52edc30d68c84e2ee0ccf4eea6da0",
-   "tamano": 217587,
+   "ruta": "mods/redirected-2.0.0+1.21.1-neoforge.jar",
+   "url": "https://cdn.modrinth.com/data/hhnR8xqU/versions/KIbZmC3Q/redirected-2.0.0%2B1.21.1-neoforge.jar",
+   "sha1": "0608eb02019e810636c99b133a3b7f55b59f992b",
+   "tamano": 153880,
    "titulo": "Redirected",
    "icono": "https://cdn.modrinth.com/data/hhnR8xqU/73c92b1cb384a94079d619651eeff5d0153b4eef_96.webp",
    "fuente": "modrinth",
    "proyectoId": "hhnR8xqU",
-   "versionId": "B9DLRbbX",
-   "version": "neoforge-1.21.1-1.0.0"
+   "versionId": "KIbZmC3Q",
+   "version": "2.0.0+1.21.1-neoforge"
   },
   {
    "ruta": "mods/reeses-sodium-options-neoforge-2.2.6+mc1.21.1.jar",
@@ -4035,16 +4041,16 @@
    "version": "neoforge-2.4"
   },
   {
-   "ruta": "mods/txnilib-neoforge-1.0.24-1.21.1.jar",
-   "url": "https://cdn.modrinth.com/data/vBbPDuOs/versions/M1CyD3Uu/txnilib-neoforge-1.0.24-1.21.1.jar",
-   "sha1": "17b1bbb96e922e683a1807a2e7bece603fdc491d",
-   "tamano": 6276522,
+   "ruta": "mods/txnilib-2.0.0+1.21.1-neoforge.jar",
+   "url": "https://cdn.modrinth.com/data/vBbPDuOs/versions/tbo2cy4H/txnilib-2.0.0%2B1.21.1-neoforge.jar",
+   "sha1": "a9400e712357413effefb0a2437256424dfdb056",
+   "tamano": 718143,
    "titulo": "TxniLib",
    "icono": "https://cdn.modrinth.com/data/vBbPDuOs/230624c5d6b08c340e02d2a0f67c737f759bf4e2_96.webp",
    "fuente": "modrinth",
    "proyectoId": "vBbPDuOs",
-   "versionId": "M1CyD3Uu",
-   "version": "neoforge-1.21.1-1.0.24"
+   "versionId": "tbo2cy4H",
+   "version": "2.0.0+1.21.1-neoforge"
   },
   {
    "ruta": "mods/unusual_furniture-2.0.7+1.21.1-neoforge.jar",
@@ -4782,8 +4788,8 @@
   }
  ],
  "config": {
-  "url": "https://github.com/PTheNOfficial/merc-modpacks/releases/download/pack-michinners/13863ff2665a4f7a0532f9c433d9ffadba313abe.tgz",
-  "sha1": "13863ff2665a4f7a0532f9c433d9ffadba313abe",
-  "tamano": 689199
+  "url": "https://github.com/PTheNOfficial/merc-modpacks/releases/download/pack-michinners/62f0305410eb5f3c5f6901a6568dfc476d8a015b.tgz",
+  "sha1": "62f0305410eb5f3c5f6901a6568dfc476d8a015b",
+  "tamano": 692774
  }
 }
