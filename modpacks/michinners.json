@@ -7,9 +7,9 @@
   "type": "neoforge",
   "version": "21.1.259"
  },
- "revision": 16,
- "actualizado": "2026-12-09T16:07:58.258Z",
- "nota": "hotfix again",
+ "revision": 17,
+ "actualizado": "2026-12-10T16:31:32.189Z",
+ "nota": "nate hi",
  "estricto": true,
  "servidor": null,
  "archivos": [
@@ -1940,16 +1940,16 @@
    "version": "9.5.1+1.21.1"
   },
   {
-   "ruta": "mods/diegesis-neoforge-1.21.1-1.0.0-beta.22.jar",
-   "url": "https://cdn.modrinth.com/data/pyljrXOa/versions/R6bIM7wE/diegesis-neoforge-1.21.1-1.0.0-beta.22.jar",
-   "sha1": "8a200afdbbe2415c93ab0424e7f8c46d2ae8738c",
-   "tamano": 1433711,
+   "ruta": "mods/diegesis-neoforge-1.21.1-1.0.0-beta.23.jar",
+   "url": "https://cdn.modrinth.com/data/pyljrXOa/versions/iUeWkNu1/diegesis-neoforge-1.21.1-1.0.0-beta.23.jar",
+   "sha1": "a4b56a68c3d342bbf35e3d5fe1ea1dad9c04d634",
+   "tamano": 1742696,
    "titulo": "Diegesis",
    "icono": "https://cdn.modrinth.com/data/pyljrXOa/c0d5b07a2a47c4e7949e9496d6286370ef764a3b_96.webp",
    "fuente": "modrinth",
    "proyectoId": "pyljrXOa",
-   "versionId": "R6bIM7wE",
-   "version": "1.0.0-beta.22+1.21.1-neoforge"
+   "versionId": "iUeWkNu1",
+   "version": "1.0.0-beta.23+1.21.1-neoforge"
   },
   {
    "ruta": "mods/doubledoors-1.21.1-7.5.jar",
@@ -2178,18 +2178,6 @@
    "proyectoId": "r0camchr",
    "versionId": "GYn7YRXz",
    "version": "1.2.0"
-  },
-  {
-   "ruta": "mods/extractrooms-2.3.0.jar",
-   "url": "https://cdn.modrinth.com/data/1DBmt9a2/versions/fbeblXQW/extractrooms-2.3.0.jar",
-   "sha1": "a1e8482477624c21e68baa0d0e7728ffd2db5de2",
-   "tamano": 2912849,
-   "titulo": "EXTRACTROOMS",
-   "icono": "https://cdn.modrinth.com/data/1DBmt9a2/030eaa25ad36f7c07717c5fd0e5c952c96a88a74_96.webp",
-   "fuente": "modrinth",
-   "proyectoId": "1DBmt9a2",
-   "versionId": "fbeblXQW",
-   "version": "2.3.0"
   },
   {
    "ruta": "mods/fancyitems-1.0.0.jar",
@@ -2505,28 +2493,28 @@
    "version": "2.4.13"
   },
   {
-   "ruta": "mods/handson_delight-neoforge-1.21.1-1.9.0.jar",
-   "url": "https://cdn.modrinth.com/data/akw8BJFr/versions/c4xEMHT4/handson_delight-neoforge-1.21.1-1.9.0.jar",
-   "sha1": "3555e851f2d06494ad8ab37c732c094fdbb4fbf3",
-   "tamano": 2156444,
+   "ruta": "mods/handson_delight-neoforge-1.21.1-1.9.1.jar",
+   "url": "https://cdn.modrinth.com/data/akw8BJFr/versions/z5FSufgp/handson_delight-neoforge-1.21.1-1.9.1.jar",
+   "sha1": "fb1930076b0fa4de617a7780ed3e8d7849cf6618",
+   "tamano": 2191999,
    "titulo": "Hands-On Delight",
    "icono": "https://cdn.modrinth.com/data/akw8BJFr/1cab907e2f90ea1f73c9202a6afdf7295d198bde_96.webp",
    "fuente": "modrinth",
    "proyectoId": "akw8BJFr",
-   "versionId": "c4xEMHT4",
-   "version": "1.9.0+1.21.1-neoforge"
+   "versionId": "z5FSufgp",
+   "version": "1.9.1+1.21.1-neoforge"
   },
   {
-   "ruta": "mods/handson_vanilla-neoforge-1.21.1-1.2.8.jar",
-   "url": "https://cdn.modrinth.com/data/vXV0SE04/versions/2HFE4ZnB/handson_vanilla-neoforge-1.21.1-1.2.8.jar",
-   "sha1": "6532cd1f5f9de585e17565a694aa53ec1782ba4b",
-   "tamano": 676336,
+   "ruta": "mods/handson_vanilla-neoforge-1.21.1-1.2.9.jar",
+   "url": "https://cdn.modrinth.com/data/vXV0SE04/versions/em0MnQSo/handson_vanilla-neoforge-1.21.1-1.2.9.jar",
+   "sha1": "729fd7a1008e4269cdfbb1008dee5553699f52ed",
+   "tamano": 696187,
    "titulo": "Hands-On Vanilla",
    "icono": "https://cdn.modrinth.com/data/vXV0SE04/9632e39b3ebcf8dafa8b6d88e18faab6da34a9b8_96.webp",
    "fuente": "modrinth",
    "proyectoId": "vXV0SE04",
-   "versionId": "2HFE4ZnB",
-   "version": "1.2.8+1.21.1-neoforge"
+   "versionId": "em0MnQSo",
+   "version": "1.2.9+1.21.1-neoforge"
   },
   {
    "ruta": "mods/iChunUtil-1.21-NeoForge-1.0.3.jar",
@@ -2993,18 +2981,6 @@
    "version": "1.57c"
   },
   {
-   "ruta": "mods/mc2_interactivefoliage-2.2.1-neoforge+1.21.1.jar",
-   "url": "https://cdn.modrinth.com/data/ba5MV2CF/versions/oKmXJIL5/mc2_interactivefoliage-2.2.1-neoforge%2B1.21.1.jar",
-   "sha1": "1e70903ffe380bf864a9811a5e4d4acd76994759",
-   "tamano": 381069,
-   "titulo": "Interactive Foliage",
-   "icono": "https://cdn.modrinth.com/data/ba5MV2CF/9dff3c6ca175352131ea747b4e606aa57a8fd11d_96.webp",
-   "fuente": "modrinth",
-   "proyectoId": "ba5MV2CF",
-   "versionId": "oKmXJIL5",
-   "version": "2.2.1-neoforge+1.21.1"
-  },
-  {
    "ruta": "mods/mezz_config-1.21.1-neoforge-0.7.1-standalone.jar",
    "url": "https://cdn.modrinth.com/data/7tEfOcA7/versions/V6oWFnxW/mezz_config-1.21.1-neoforge-0.7.1-standalone.jar",
    "sha1": "2382e29c9a0f44d4f4b9baa4cb3f6a356e048e60",
@@ -3027,18 +3003,6 @@
    "proyectoId": "codAaoxh",
    "versionId": "vcVnfiCM",
    "version": "1.10.0+1.21.1-neoforge"
-  },
-  {
-   "ruta": "mods/milkywaylib-1.1.0.jar",
-   "url": "https://cdn.modrinth.com/data/3xkG1Dfb/versions/YLmlGXWX/milkywaylib-1.1.0.jar",
-   "sha1": "59c233fd47693c053cd970786c91ef1c20fa061c",
-   "tamano": 392127,
-   "titulo": "MilkyWayLib",
-   "icono": "https://cdn.modrinth.com/data/3xkG1Dfb/b4d00a788e145d22c37f645311e4c2533f1ef7bf.png",
-   "fuente": "modrinth",
-   "proyectoId": "3xkG1Dfb",
-   "versionId": "YLmlGXWX",
-   "version": "1.1.0"
   },
   {
    "ruta": "mods/mobspawncontroller-neoforge-1.21.1-1.4.3.jar",
@@ -3859,18 +3823,6 @@
    "proyectoId": "fFEIiSDQ",
    "versionId": "JuYIXjpy",
    "version": "1.21.1-4.1.4"
-  },
-  {
-   "ruta": "mods/sway-2.4.5-neoforge+1.21.1.jar",
-   "url": "https://cdn.modrinth.com/data/Gj6Yce3v/versions/uGTq42kW/sway-2.4.5-neoforge%2B1.21.1.jar",
-   "sha1": "6c1664020f8f0e0bd3771fbebdc4707993527a18",
-   "tamano": 74388,
-   "titulo": "SWAY API",
-   "icono": "https://cdn.modrinth.com/data/Gj6Yce3v/7e303b8fe41a607e41fe9f525d8851b069a910f0_96.webp",
-   "fuente": "modrinth",
-   "proyectoId": "Gj6Yce3v",
-   "versionId": "uGTq42kW",
-   "version": "2.4.5-neoforge+1.21.1"
   },
   {
    "ruta": "mods/takeaseat-1.0.5-1.21.1-neoforge.jar",
@@ -4788,8 +4740,8 @@
   }
  ],
  "config": {
-  "url": "https://github.com/PTheNOfficial/merc-modpacks/releases/download/pack-michinners/8e9f18c500c5f3361e2812f9d26ccbfb4c495378.tgz",
-  "sha1": "8e9f18c500c5f3361e2812f9d26ccbfb4c495378",
-  "tamano": 693271
+  "url": "https://github.com/PTheNOfficial/merc-modpacks/releases/download/pack-michinners/6bde49fba61e5ccf7d12d806dc463eb992016907.tgz",
+  "sha1": "6bde49fba61e5ccf7d12d806dc463eb992016907",
+  "tamano": 694231
  }
 }
