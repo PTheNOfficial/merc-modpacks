@@ -7,9 +7,9 @@
   "type": "neoforge",
   "version": "21.1.259"
  },
- "revision": 17,
- "actualizado": "2026-12-10T16:31:32.189Z",
- "nota": "nate hi",
+ "revision": 18,
+ "actualizado": "2026-12-11T20:30:33.781Z",
+ "nota": null,
  "estricto": true,
  "servidor": null,
  "archivos": [
@@ -261,30 +261,6 @@
    "version": "v21.1.1-1.21.1-NeoForge"
   },
   {
-   "ruta": "mods/DiagonalWalls-v21.1.2-1.21.1-NeoForge.jar",
-   "url": "https://cdn.modrinth.com/data/FQgc8dib/versions/2k3GCxEt/DiagonalWalls-v21.1.2-1.21.1-NeoForge.jar",
-   "sha1": "f2aed3ac68f5cc5e41ccc9d493f2706b0df53296",
-   "tamano": 167853,
-   "titulo": "Diagonal Walls",
-   "icono": "https://cdn.modrinth.com/data/FQgc8dib/0745f35d35c516d64bd1d18e8299177b7368c637_96.webp",
-   "fuente": "modrinth",
-   "proyectoId": "FQgc8dib",
-   "versionId": "2k3GCxEt",
-   "version": "v21.1.2-1.21.1-NeoForge"
-  },
-  {
-   "ruta": "mods/DiagonalWindows-v21.1.1-1.21.1-NeoForge.jar",
-   "url": "https://cdn.modrinth.com/data/oOi0CKes/versions/IwUmOLxe/DiagonalWindows-v21.1.1-1.21.1-NeoForge.jar",
-   "sha1": "a2d28a50756a297d77f0a0fb9a015f4c2c501700",
-   "tamano": 172170,
-   "titulo": "Diagonal Windows",
-   "icono": "https://cdn.modrinth.com/data/oOi0CKes/a4b42391c018e28ee919580805f0e65379717a5c_96.webp",
-   "fuente": "modrinth",
-   "proyectoId": "oOi0CKes",
-   "versionId": "IwUmOLxe",
-   "version": "v21.1.1-1.21.1-NeoForge"
-  },
-  {
    "ruta": "mods/Ding-1.21-NeoForge-1.5.0.jar",
    "url": "https://cdn.modrinth.com/data/UEtTD3gP/versions/xDYKoTCG/Ding-1.21-NeoForge-1.5.0.jar",
    "sha1": "67be6a0f10b3fcd98ead58770e00636eb677389a",
@@ -473,16 +449,16 @@
    "version": "2.3.0"
   },
   {
-   "ruta": "mods/ItemPhysic_NEOFORGE_v1.8.17_mc1.21.1.jar",
-   "url": "https://cdn.modrinth.com/data/aT8BzaOj/versions/rYw9JKpB/ItemPhysic_NEOFORGE_v1.8.17_mc1.21.1.jar",
-   "sha1": "1e79f5b43efa5a46f37dd8fc5f640b1df7916d49",
-   "tamano": 54627,
-   "titulo": "ItemPhysic",
-   "icono": "https://cdn.modrinth.com/data/aT8BzaOj/0b6af647b8bd2f5b7230b86566311692273f3360_96.webp",
+   "ruta": "mods/ItemPhysicLite_NEOFORGE_v1.6.13_mc1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/OuyCgP8t/versions/KyZkwHoQ/ItemPhysicLite_NEOFORGE_v1.6.13_mc1.21.1.jar",
+   "sha1": "38304137e8eb0f01ba91b9201407e56d5e0e37cb",
+   "tamano": 20187,
+   "titulo": "ItemPhysic Lite",
+   "icono": "https://cdn.modrinth.com/data/OuyCgP8t/0b6af647b8bd2f5b7230b86566311692273f3360_96.webp",
    "fuente": "modrinth",
-   "proyectoId": "aT8BzaOj",
-   "versionId": "rYw9JKpB",
-   "version": "1.8.17"
+   "proyectoId": "OuyCgP8t",
+   "versionId": "KyZkwHoQ",
+   "version": "1.6.13"
   },
   {
    "ruta": "mods/Jade-1.21.1-NeoForge-15.11.0.jar",
@@ -4740,8 +4716,8 @@
   }
  ],
  "config": {
-  "url": "https://github.com/PTheNOfficial/merc-modpacks/releases/download/pack-michinners/6bde49fba61e5ccf7d12d806dc463eb992016907.tgz",
-  "sha1": "6bde49fba61e5ccf7d12d806dc463eb992016907",
-  "tamano": 694231
+  "url": "https://github.com/PTheNOfficial/merc-modpacks/releases/download/pack-michinners/d08a7cfc3045016beacc488991b3c7ebb9274db9.tgz",
+  "sha1": "d08a7cfc3045016beacc488991b3c7ebb9274db9",
+  "tamano": 694414
  }
 }
