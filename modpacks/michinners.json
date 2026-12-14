@@ -7,11 +7,11 @@
   "type": "neoforge",
   "version": "21.1.259"
  },
- "revision": 18,
- "actualizado": "2026-12-11T20:30:33.781Z",
- "nota": null,
+ "revision": 19,
+ "actualizado": "2026-12-14T14:23:39.835Z",
+ "nota": "actualización estándar",
  "estricto": true,
- "servidor": null,
+ "servidor": "michinsafio.holy.gg",
  "archivos": [
   {
    "ruta": "mods/0Pack2Reload-NeoForge-1.21.1-1.0.1.jar",
@@ -545,16 +545,16 @@
    "version": "1.0c"
   },
   {
-   "ruta": "mods/LivingWind-NeoForge-1.21.1-v1.4.2.jar",
-   "url": "https://edge.forgecdn.net/files/9974/590/LivingWind-NeoForge-1.21.1-v1.4.2.jar",
-   "sha1": "b146d92e4526d2433fbc135b077e65c156009e0b",
-   "tamano": 20471037,
+   "ruta": "mods/LivingWind-NeoForge-1.21.1-v1.5.0.jar",
+   "url": "https://edge.forgecdn.net/files/10279/136/LivingWind-NeoForge-1.21.1-v1.5.0.jar",
+   "sha1": "202d01476bd0c74f2c4bdee63498e65e6afc4bbc",
+   "tamano": 20755034,
    "titulo": "Living Wind",
    "icono": "https://media.forgecdn.net/avatars/2116/585/639275262496729047.webp",
    "fuente": "curseforge",
    "proyectoId": "1743716",
-   "versionId": "9974590",
-   "version": "LivingWind-NeoForge-1.21.1-v1.4.2.jar"
+   "versionId": "10279136",
+   "version": "LivingWind-NeoForge-1.21.1-v1.5.0.jar"
   },
   {
    "ruta": "mods/Luminous Beasts V1.2.8 - NeoForge 1.21.1.jar",
@@ -1243,16 +1243,16 @@
    "version": "1.4.3+1.21.1-neoforge"
   },
   {
-   "ruta": "mods/astemirlib_re-1.21.1-forge-1.2.988-SNAPSHOT.jar",
-   "url": "https://cdn.modrinth.com/data/xMZpvyiF/versions/sRcfgtNX/astemirlib_re-1.21.1-forge-1.2.988-SNAPSHOT.jar",
-   "sha1": "71f63725048a167a697f9179a9582d8d7b0bd957",
-   "tamano": 1142309,
+   "ruta": "mods/astemirlib_re-1.21.1-forge-1.5.1-SNAPSHOT.jar",
+   "url": "https://cdn.modrinth.com/data/xMZpvyiF/versions/7IuH40OY/astemirlib_re-1.21.1-forge-1.5.1-SNAPSHOT.jar",
+   "sha1": "4deabd06aba13f80ead0415949c1423d4cff4498",
+   "tamano": 2003936,
    "titulo": "Astemir Re Lib",
    "icono": "https://cdn.modrinth.com/data/xMZpvyiF/dbb52b74757dd0b23026692867e97ebb34ad5f0e_96.webp",
    "fuente": "modrinth",
    "proyectoId": "xMZpvyiF",
-   "versionId": "sRcfgtNX",
-   "version": "NeoForge-1.21.1-1.2.988-SNAPSHOT"
+   "versionId": "7IuH40OY",
+   "version": "NeoForge-1.21.1-1.5.1-SNAPSHOT"
   },
   {
    "ruta": "mods/astikorcartsredux-1.2.4.jar",
@@ -1748,16 +1748,16 @@
    "version": "1.21.0-1.3.8"
   },
   {
-   "ruta": "mods/crampedness-1.21.1-neoforge-1.3.0.jar",
-   "url": "https://cdn.modrinth.com/data/HNIOnMdJ/versions/FeBdaDiF/crampedness-1.21.1-neoforge-1.3.0.jar",
-   "sha1": "cf0987db29c80a15d54acad93f3ad718a4434650",
-   "tamano": 62353,
+   "ruta": "mods/crampedness-1.21.1-neoforge-1.3.1.jar",
+   "url": "https://cdn.modrinth.com/data/HNIOnMdJ/versions/VoR9Kafi/crampedness-1.21.1-neoforge-1.3.1.jar",
+   "sha1": "2214897d265a6e02d867f96d80e2432d7162e531",
+   "tamano": 65294,
    "titulo": "Crampedness",
    "icono": "https://cdn.modrinth.com/data/HNIOnMdJ/2e2fc85dbafdae223d70d11060aef2a64f5a5c82.gif",
    "fuente": "modrinth",
    "proyectoId": "HNIOnMdJ",
-   "versionId": "FeBdaDiF",
-   "version": "1.21.1-neoforge-1.3.0"
+   "versionId": "VoR9Kafi",
+   "version": "1.21.1-neoforge-1.3.1"
   },
   {
    "ruta": "mods/create-1.21.1-6.0.10.jar",
@@ -1820,16 +1820,16 @@
    "version": "1.3.4-mc1.21.1"
   },
   {
-   "ruta": "mods/create_walking_steel-2.0.0.jar",
-   "url": "https://cdn.modrinth.com/data/YDfSQUPe/versions/yGMiYxKE/create_walking_steel-2.0.0.jar",
-   "sha1": "5384e96ee36cbf8cc80e51c56e1b3416daaa32bf",
-   "tamano": 434630,
+   "ruta": "mods/create_walking_steel-2.0.1.jar",
+   "url": "https://cdn.modrinth.com/data/YDfSQUPe/versions/evM5nEkM/create_walking_steel-2.0.1.jar",
+   "sha1": "6a0e4001da2f65fe699362503178a929dfe558de",
+   "tamano": 499808,
    "titulo": "Create : Walking steel",
    "icono": "https://cdn.modrinth.com/data/YDfSQUPe/083bfc68c19bb4aa8ba34c604473ca94eb749d5b_96.webp",
    "fuente": "modrinth",
    "proyectoId": "YDfSQUPe",
-   "versionId": "yGMiYxKE",
-   "version": "2.0.0"
+   "versionId": "evM5nEkM",
+   "version": "2.0.1"
   },
   {
    "ruta": "mods/createbetterfps-1.21.1-1.1.5.jar",
@@ -1916,16 +1916,16 @@
    "version": "9.5.1+1.21.1"
   },
   {
-   "ruta": "mods/diegesis-neoforge-1.21.1-1.0.0-beta.23.jar",
-   "url": "https://cdn.modrinth.com/data/pyljrXOa/versions/iUeWkNu1/diegesis-neoforge-1.21.1-1.0.0-beta.23.jar",
-   "sha1": "a4b56a68c3d342bbf35e3d5fe1ea1dad9c04d634",
-   "tamano": 1742696,
+   "ruta": "mods/diegesis-neoforge-1.21.1-1.0.0-beta.27.jar",
+   "url": "https://cdn.modrinth.com/data/pyljrXOa/versions/vVPVsSLy/diegesis-neoforge-1.21.1-1.0.0-beta.27.jar",
+   "sha1": "b1352e067553a455881481039a83bd393d7d6b97",
+   "tamano": 2086886,
    "titulo": "Diegesis",
    "icono": "https://cdn.modrinth.com/data/pyljrXOa/c0d5b07a2a47c4e7949e9496d6286370ef764a3b_96.webp",
    "fuente": "modrinth",
    "proyectoId": "pyljrXOa",
-   "versionId": "iUeWkNu1",
-   "version": "1.0.0-beta.23+1.21.1-neoforge"
+   "versionId": "vVPVsSLy",
+   "version": "1.0.0-beta.27+1.21.1-neoforge"
   },
   {
    "ruta": "mods/doubledoors-1.21.1-7.5.jar",
@@ -1952,16 +1952,16 @@
    "version": "1.1.0"
   },
   {
-   "ruta": "mods/ec_ad-neoforge-1.21.1-1.0.8.jar",
-   "url": "https://cdn.modrinth.com/data/RQU6eQq9/versions/OhFiFZWb/ec_ad-neoforge-1.21.1-1.0.8.jar",
-   "sha1": "26865c07c0517e21387a34f0c11f7a7fac9b3e47",
-   "tamano": 8691356,
+   "ruta": "mods/ec_ad-neoforge-1.21.1-1.0.9.jar",
+   "url": "https://cdn.modrinth.com/data/RQU6eQq9/versions/H9Vsbz68/ec_ad-neoforge-1.21.1-1.0.9.jar",
+   "sha1": "8ee70e9133e793a20e08bcc9d620b9d1cb385aa1",
+   "tamano": 8702184,
    "titulo": "Archie's Dinosaurs",
    "icono": "https://cdn.modrinth.com/data/RQU6eQq9/bebab4b647350146d5513b9fb5f79163e975683c_96.webp",
    "fuente": "modrinth",
    "proyectoId": "RQU6eQq9",
-   "versionId": "OhFiFZWb",
-   "version": "1.0.8"
+   "versionId": "H9Vsbz68",
+   "version": "1.0.9"
   },
   {
    "ruta": "mods/eg_fix_horizontal_camera_lag-1.1.1-neoforge-mc1.21.jar",
@@ -2385,16 +2385,16 @@
    "version": "ftb-xmod-compat-neoforge-21.1.15.jar"
   },
   {
-   "ruta": "mods/fwa+1.21.1-neoforge-1.3.10.jar",
-   "url": "https://cdn.modrinth.com/data/IAzUFvS6/versions/hLXAMrG5/fwa%2B1.21.1-neoforge-1.3.10.jar",
-   "sha1": "cce4dcc01733228ca300aa0a4243caee8e1ee15a",
-   "tamano": 410968,
+   "ruta": "mods/fwa+1.21.1-neoforge-1.3.15.jar",
+   "url": "https://cdn.modrinth.com/data/IAzUFvS6/versions/uqDYOAEu/fwa%2B1.21.1-neoforge-1.3.15.jar",
+   "sha1": "6b12b83c4bcade77ad401c5df3472648d854b103",
+   "tamano": 417721,
    "titulo": "Fancy World Animations [FWA]",
    "icono": "https://cdn.modrinth.com/data/IAzUFvS6/d4d09297c301994b44fdd6fbdfe7468aeb476beb_96.webp",
    "fuente": "modrinth",
    "proyectoId": "IAzUFvS6",
-   "versionId": "hLXAMrG5",
-   "version": "1.3.10"
+   "versionId": "uqDYOAEu",
+   "version": "1.3.15"
   },
   {
    "ruta": "mods/geckolib-neoforge-1.21.1-4.9.6.jar",
@@ -2469,28 +2469,28 @@
    "version": "2.4.13"
   },
   {
-   "ruta": "mods/handson_delight-neoforge-1.21.1-1.9.1.jar",
-   "url": "https://cdn.modrinth.com/data/akw8BJFr/versions/z5FSufgp/handson_delight-neoforge-1.21.1-1.9.1.jar",
-   "sha1": "fb1930076b0fa4de617a7780ed3e8d7849cf6618",
-   "tamano": 2191999,
+   "ruta": "mods/handson_delight-neoforge-1.21.1-1.10.0.jar",
+   "url": "https://cdn.modrinth.com/data/akw8BJFr/versions/mpTc6u7q/handson_delight-neoforge-1.21.1-1.10.0.jar",
+   "sha1": "7dc819842d54accc46e2d50a3a14c987bf1cded4",
+   "tamano": 2200304,
    "titulo": "Hands-On Delight",
    "icono": "https://cdn.modrinth.com/data/akw8BJFr/1cab907e2f90ea1f73c9202a6afdf7295d198bde_96.webp",
    "fuente": "modrinth",
    "proyectoId": "akw8BJFr",
-   "versionId": "z5FSufgp",
-   "version": "1.9.1+1.21.1-neoforge"
+   "versionId": "mpTc6u7q",
+   "version": "1.10.0+1.21.1-neoforge"
   },
   {
-   "ruta": "mods/handson_vanilla-neoforge-1.21.1-1.2.9.jar",
-   "url": "https://cdn.modrinth.com/data/vXV0SE04/versions/em0MnQSo/handson_vanilla-neoforge-1.21.1-1.2.9.jar",
-   "sha1": "729fd7a1008e4269cdfbb1008dee5553699f52ed",
-   "tamano": 696187,
+   "ruta": "mods/handson_vanilla-neoforge-1.21.1-1.4.1.jar",
+   "url": "https://cdn.modrinth.com/data/vXV0SE04/versions/WMui3nkn/handson_vanilla-neoforge-1.21.1-1.4.1.jar",
+   "sha1": "47f10e15f2fccd3ab698d48ad8376c8c8ff90cd8",
+   "tamano": 878008,
    "titulo": "Hands-On Vanilla",
    "icono": "https://cdn.modrinth.com/data/vXV0SE04/9632e39b3ebcf8dafa8b6d88e18faab6da34a9b8_96.webp",
    "fuente": "modrinth",
    "proyectoId": "vXV0SE04",
-   "versionId": "em0MnQSo",
-   "version": "1.2.9+1.21.1-neoforge"
+   "versionId": "WMui3nkn",
+   "version": "1.4.1+1.21.1-neoforge"
   },
   {
    "ruta": "mods/iChunUtil-1.21-NeoForge-1.0.3.jar",
@@ -4716,8 +4716,8 @@
   }
  ],
  "config": {
-  "url": "https://github.com/PTheNOfficial/merc-modpacks/releases/download/pack-michinners/d08a7cfc3045016beacc488991b3c7ebb9274db9.tgz",
-  "sha1": "d08a7cfc3045016beacc488991b3c7ebb9274db9",
-  "tamano": 694414
+  "url": "https://github.com/PTheNOfficial/merc-modpacks/releases/download/pack-michinners/2a6636dbb235f8269f100fce6826ebcc61472e24.tgz",
+  "sha1": "2a6636dbb235f8269f100fce6826ebcc61472e24",
+  "tamano": 694529
  }
 }
