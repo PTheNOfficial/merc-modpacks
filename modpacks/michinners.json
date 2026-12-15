@@ -7,9 +7,9 @@
   "type": "neoforge",
   "version": "21.1.259"
  },
- "revision": 21,
- "actualizado": "2026-12-15T16:01:23.716Z",
- "nota": "add addons create",
+ "revision": 22,
+ "actualizado": "2026-12-15T17:50:20.970Z",
+ "nota": "add create addon",
  "estricto": true,
  "servidor": "michinsafio.holy.gg",
  "archivos": [
@@ -1878,6 +1878,18 @@
    "proyectoId": "ZM3tt6p1",
    "versionId": "yzsE99E2",
    "version": "1.21.1-1.3.16"
+  },
+  {
+   "ruta": "mods/createliquidfuel-3.0.0-1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/sH9tXU9f/versions/rLn2bDVE/createliquidfuel-3.0.0-1.21.1.jar",
+   "sha1": "c061215a48f76d909675894aab165f1261267ab2",
+   "tamano": 21815,
+   "titulo": "Create: Liquid Fuel",
+   "icono": "https://cdn.modrinth.com/data/sH9tXU9f/ce091b34acb542debae4a075ec4c1cec31e083f9_96.webp",
+   "fuente": "modrinth",
+   "proyectoId": "sH9tXU9f",
+   "versionId": "rLn2bDVE",
+   "version": "3.0.0-1.21.1"
   },
   {
    "ruta": "mods/createpropulsion-2.1.jar",
@@ -4740,8 +4752,8 @@
   }
  ],
  "config": {
-  "url": "https://github.com/PTheNOfficial/merc-modpacks/releases/download/pack-michinners/a9422ba5fb498e0648390d960f70587fed88798c.tgz",
-  "sha1": "a9422ba5fb498e0648390d960f70587fed88798c",
-  "tamano": 700365
+  "url": "https://github.com/PTheNOfficial/merc-modpacks/releases/download/pack-michinners/594d496d812f0d95bed80cd7814558a45bcf3fb8.tgz",
+  "sha1": "594d496d812f0d95bed80cd7814558a45bcf3fb8",
+  "tamano": 700356
  }
 }
