@@ -7,9 +7,9 @@
   "type": "neoforge",
   "version": "21.1.259"
  },
- "revision": 20,
- "actualizado": "2026-12-14T14:38:06.700Z",
- "nota": "hotfix",
+ "revision": 21,
+ "actualizado": "2026-12-15T16:01:23.716Z",
+ "nota": "add addons create",
  "estricto": true,
  "servidor": "michinsafio.holy.gg",
  "archivos": [
@@ -1736,6 +1736,18 @@
    "version": "connectivity-1.21.1-7.7.jar"
   },
   {
+   "ruta": "mods/copycats-3.0.11+mc.1.21.1-neoforge.jar",
+   "url": "https://cdn.modrinth.com/data/UT2M39wf/versions/zLlVJXf0/copycats-3.0.11%2Bmc.1.21.1-neoforge.jar",
+   "sha1": "020a921b43794bb2172d48a5e6ec4a4f56a681b9",
+   "tamano": 1805121,
+   "titulo": "Create: Copycats+",
+   "icono": "https://cdn.modrinth.com/data/UT2M39wf/17960b56556c644249686a22172eda0924f8bbe0_96.webp",
+   "fuente": "modrinth",
+   "proyectoId": "UT2M39wf",
+   "versionId": "zLlVJXf0",
+   "version": "3.0.11+mc.1.21.1-neoforge"
+  },
+  {
    "ruta": "mods/coroutil-neoforge-1.21.0-1.3.8.jar",
    "url": "https://cdn.modrinth.com/data/rLLJ1OZM/versions/H2YXCYUY/coroutil-neoforge-1.21.0-1.3.8.jar",
    "sha1": "b044c51d00d60b5645a0c0890812935cd933555f",
@@ -1854,6 +1866,18 @@
    "proyectoId": "GWp4jCJj",
    "versionId": "bOiDu0LS",
    "version": "5.11.7"
+  },
+  {
+   "ruta": "mods/createdieselgenerators-1.21.1-1.3.16.jar",
+   "url": "https://cdn.modrinth.com/data/ZM3tt6p1/versions/yzsE99E2/createdieselgenerators-1.21.1-1.3.16.jar",
+   "sha1": "93e12d7febbe8b032b8609a5994db90a928cf556",
+   "tamano": 3155795,
+   "titulo": "Create: Diesel Generators",
+   "icono": "https://cdn.modrinth.com/data/ZM3tt6p1/53719ad7b62929d86b6b02bd8f54d15da0217885_96.webp",
+   "fuente": "modrinth",
+   "proyectoId": "ZM3tt6p1",
+   "versionId": "yzsE99E2",
+   "version": "1.21.1-1.3.16"
   },
   {
    "ruta": "mods/createpropulsion-2.1.jar",
@@ -4716,8 +4740,8 @@
   }
  ],
  "config": {
-  "url": "https://github.com/PTheNOfficial/merc-modpacks/releases/download/pack-michinners/d460f4b116213b7acda411cdd1f4c9998779cefa.tgz",
-  "sha1": "d460f4b116213b7acda411cdd1f4c9998779cefa",
-  "tamano": 698790
+  "url": "https://github.com/PTheNOfficial/merc-modpacks/releases/download/pack-michinners/a9422ba5fb498e0648390d960f70587fed88798c.tgz",
+  "sha1": "a9422ba5fb498e0648390d960f70587fed88798c",
+  "tamano": 700365
  }
 }
