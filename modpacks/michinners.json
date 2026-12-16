@@ -7,9 +7,9 @@
   "type": "neoforge",
   "version": "21.1.259"
  },
- "revision": 22,
- "actualizado": "2026-12-15T17:50:20.970Z",
- "nota": "add create addon",
+ "revision": 23,
+ "actualizado": "2026-12-16T18:31:40.901Z",
+ "nota": "update sign plates",
  "estricto": true,
  "servidor": "michinsafio.holy.gg",
  "archivos": [
@@ -907,16 +907,16 @@
    "version": "1.21.1-5.3.1+neoforge"
   },
   {
-   "ruta": "mods/SignPlates-NeoForge-1.21.1-1.1.2.jar",
-   "url": "https://cdn.modrinth.com/data/wugi0dCa/versions/6TRwWVqd/SignPlates-NeoForge-1.21.1-1.1.2.jar",
-   "sha1": "68323a2db6a86f6031cac2a3ba942cb390f6f1ef",
-   "tamano": 895336,
+   "ruta": "mods/SignPlates-NeoForge-1.21.1-v1.2.1.jar",
+   "url": "https://cdn.modrinth.com/data/wugi0dCa/versions/wjSZa836/SignPlates-NeoForge-1.21.1-v1.2.1.jar",
+   "sha1": "9d8818b669a5810bde3028aef5efe4bb78214507",
+   "tamano": 808250,
    "titulo": "Sign Plates: Letters & Symbols",
    "icono": "https://cdn.modrinth.com/data/wugi0dCa/4e6ee5151c94cee445e43ca2634f304e6632272f_96.webp",
    "fuente": "modrinth",
    "proyectoId": "wugi0dCa",
-   "versionId": "6TRwWVqd",
-   "version": "v1.1.2-NeoForge-1.21.1"
+   "versionId": "wjSZa836",
+   "version": "v1.2.1-NeoForge-1.21.1"
   },
   {
    "ruta": "mods/Sinew-1.21.1-1.5.0.jar",
@@ -4752,8 +4752,8 @@
   }
  ],
  "config": {
-  "url": "https://github.com/PTheNOfficial/merc-modpacks/releases/download/pack-michinners/594d496d812f0d95bed80cd7814558a45bcf3fb8.tgz",
-  "sha1": "594d496d812f0d95bed80cd7814558a45bcf3fb8",
-  "tamano": 700356
+  "url": "https://github.com/PTheNOfficial/merc-modpacks/releases/download/pack-michinners/9105ebf3fe672d7dae08e52672c99682239ba3d1.tgz",
+  "sha1": "9105ebf3fe672d7dae08e52672c99682239ba3d1",
+  "tamano": 702745
  }
 }
