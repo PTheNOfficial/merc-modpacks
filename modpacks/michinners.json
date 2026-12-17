@@ -7,9 +7,9 @@
   "type": "neoforge",
   "version": "21.1.259"
  },
- "revision": 24,
- "actualizado": "2026-12-17T03:03:28.872Z",
- "nota": "add create deco",
+ "revision": 25,
+ "actualizado": "2026-12-17T17:05:33.583Z",
+ "nota": "add deep seas, waystones",
  "estricto": true,
  "servidor": "michinsafio.holy.gg",
  "archivos": [
@@ -1830,6 +1830,18 @@
    "proyectoId": "Vg5TIO6d",
    "versionId": "nu0SRAzo",
    "version": "1.3.4-mc1.21.1"
+  },
+  {
+   "ruta": "mods/create_submarine-3.4.8.jar",
+   "url": "https://cdn.modrinth.com/data/mva5q4qZ/versions/ZL3n46XL/create_submarine-3.4.8.jar",
+   "sha1": "5c1ae9efd408e8be0d373b36e37a0416ba4b2a19",
+   "tamano": 12435647,
+   "titulo": "Create Deep Seas [BETA]",
+   "icono": "https://cdn.modrinth.com/data/mva5q4qZ/f165f28003c4dfe2b3d0a1d98592d197832757a5_96.webp",
+   "fuente": "modrinth",
+   "proyectoId": "mva5q4qZ",
+   "versionId": "ZL3n46XL",
+   "version": "3.4.8"
   },
   {
    "ruta": "mods/create_walking_steel-2.0.1.jar",
@@ -4113,6 +4125,30 @@
    "version": "1.21.0-1.2.7"
   },
   {
+   "ruta": "mods/waystones-neoforge-1.21.1-21.1.48.jar",
+   "url": "https://cdn.modrinth.com/data/LOpKHB2A/versions/EpHwPiaA/waystones-neoforge-1.21.1-21.1.48.jar",
+   "sha1": "0ae4ae9ae6622e9dfca22cf611f995b0d5468919",
+   "tamano": 1254655,
+   "titulo": "Waystones",
+   "icono": "https://cdn.modrinth.com/data/LOpKHB2A/d56c030a875582aff5bab477ddcfec317a1610f0_96.webp",
+   "fuente": "modrinth",
+   "proyectoId": "LOpKHB2A",
+   "versionId": "EpHwPiaA",
+   "version": "21.1.48+neoforge-1.21.1"
+  },
+  {
+   "ruta": "mods/waystonessable-2.0.0-SNAPSHOT.jar",
+   "url": "https://cdn.modrinth.com/data/BxhPGfcK/versions/oFvFX8W4/waystonessable-2.0.0-SNAPSHOT.jar",
+   "sha1": "a1232c2ba255dffecfe7e24551928eaec503f472",
+   "tamano": 136386,
+   "titulo": "Waystones: Sable (Create Aeronautics Addon)",
+   "icono": "https://cdn.modrinth.com/data/BxhPGfcK/ea07787d00ec59188b9885a4d6fbd95e69e1458d_96.webp",
+   "fuente": "modrinth",
+   "proyectoId": "BxhPGfcK",
+   "versionId": "oFvFX8W4",
+   "version": "2.0.0-SNAPSHOT"
+  },
+  {
    "ruta": "mods/whitecap-2.4.2-neoforge-1.21.1.jar",
    "url": "https://edge.forgecdn.net/files/9553/263/whitecap-2.4.2-neoforge-1.21.1.jar",
    "sha1": "00c1e60c7fce7d8de0f8e274ef84c1ee3bc96960",
@@ -4764,8 +4800,8 @@
   }
  ],
  "config": {
-  "url": "https://github.com/PTheNOfficial/merc-modpacks/releases/download/pack-michinners/7e930f4b38240e12b19c0fb85929f824ec1066a2.tgz",
-  "sha1": "7e930f4b38240e12b19c0fb85929f824ec1066a2",
-  "tamano": 702688
+  "url": "https://github.com/PTheNOfficial/merc-modpacks/releases/download/pack-michinners/034460eb248421bc1706c0cbdcb57d27b775a1de.tgz",
+  "sha1": "034460eb248421bc1706c0cbdcb57d27b775a1de",
+  "tamano": 778589
  }
 }
