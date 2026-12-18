@@ -7,9 +7,9 @@
   "type": "neoforge",
   "version": "21.1.259"
  },
- "revision": 26,
- "actualizado": "2026-12-18T01:07:57.733Z",
- "nota": "Added Relics, Artifacts, Create Aeroworks",
+ "revision": 27,
+ "actualizado": "2026-12-18T01:36:13.889Z",
+ "nota": "SDJHGFSDHJDFASHJDA",
  "estricto": true,
  "servidor": "michinsafio.holy.gg",
  "archivos": [
@@ -3534,18 +3534,6 @@
    "version": "0.12.14"
   },
   {
-   "ruta": "mods/reliquified_artifacts-1.21.1-1.0.13.jar",
-   "url": "https://cdn.modrinth.com/data/GnU07giL/versions/UlTxdDJO/reliquified_artifacts-1.21.1-1.0.13.jar",
-   "sha1": "6d274b92961be45fb389bd0379a654e50bb8754d",
-   "tamano": 735913,
-   "titulo": "Reliquified Artifacts",
-   "icono": "https://cdn.modrinth.com/data/GnU07giL/df819c4f12475b0df8ca7399baf556f1cfa072fe.gif",
-   "fuente": "modrinth",
-   "proyectoId": "GnU07giL",
-   "versionId": "UlTxdDJO",
-   "version": "1.0.13"
-  },
-  {
    "ruta": "mods/resourcefulconfig-neoforge-1.21-3.0.11.jar",
    "url": "https://cdn.modrinth.com/data/M1953qlQ/versions/lSbyRD6v/resourcefulconfig-neoforge-1.21-3.0.11.jar",
    "sha1": "6bf2b6ea9c071c00a2abcdc552667fb6f7d21031",
@@ -4848,8 +4836,8 @@
   }
  ],
  "config": {
-  "url": "https://github.com/PTheNOfficial/merc-modpacks/releases/download/pack-michinners/5b61f01c61cdf027d2f0874389400478608667b3.tgz",
-  "sha1": "5b61f01c61cdf027d2f0874389400478608667b3",
-  "tamano": 779024
+  "url": "https://github.com/PTheNOfficial/merc-modpacks/releases/download/pack-michinners/383401f8066572c22eacbfa949481d2df60672ad.tgz",
+  "sha1": "383401f8066572c22eacbfa949481d2df60672ad",
+  "tamano": 781985
  }
 }
